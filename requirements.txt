@@ -1,0 +1,16 @@
+dbt-duckdb==1.11.1
+duckdb==2.0.1
+pyarrow==26.0.1
+matplotlib==3.11.2
+openpyxl==3.1.5
+dagster==1.13.31
+dagster-dbt==0.29.31
+dagster-webserver==1.13.31
+dbt-bigquery==1.11.3
+google-cloud-bigquery==3.47.0
+sqlglot==30.33.0
+pytest==9.2.0
+# dbt needs protobuf 6; these grpc versions are the newest that accept it.
+protobuf==6.33.6
+grpcio==1.85.3
+grpcio-health-checking==1.78.2

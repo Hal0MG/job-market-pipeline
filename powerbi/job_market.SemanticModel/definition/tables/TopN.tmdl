@@ -1,0 +1,17 @@
+table TopN
+	lineageTag: 6e9b2389-12f1-59c9-ad3f-21cdf1333f4f
+
+	column Value
+		dataType: int64
+		formatString: 0
+		lineageTag: 4d748068-85e2-5dc2-a74d-405c18008cb5
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Value]
+
+		annotation SummarizationSetBy = User
+
+	partition TopN = calculated
+		mode: import
+		source = GENERATESERIES ( 5, 25, 5 )
+

@@ -1,0 +1,147 @@
+// DAX measures for the job market report.
+// Model: fact_posting, dim_company, dim_skill, bridge_posting_skill, dim_date (exports/bi/).
+// Create a home table for measures first (Home > Enter data > name it _Measures > Load),
+// then add each measure with Modeling > New measure. Paste one measure at a time.
+// "Entry level" means seniority "Entry level" or "Intern", the same rule as mart_company_demand.
+
+// ---------------------------------------------------------------- Base counts
+
+Postings =
+DISTINCTCOUNT ( fact_posting[posting_key] )
+// One row per posting, so COUNTROWS ( fact_posting ) gives the same number.
+// Format: Whole number, thousands separator.
+
+Described Postings =
+CALCULATE ( [Postings], fact_posting[has_description] = 1 )
+// Denominator for skill shares: only postings with a description can mention a skill.
+
+Entry-level Postings =
+CALCULATE (
+    [Postings],
+    fact_posting[seniority] IN { "Entry level", "Intern" }
+)
+
+Entry-level Share =
+DIVIDE ( [Entry-level Postings], [Postings] )
+// Format: Percentage, 1 decimal. DIVIDE returns BLANK instead of an error when the denominator is 0.
+
+Remote Postings =
+CALCULATE ( [Postings], fact_posting[is_remote] = 1 )
+
+Remote Share =
+DIVIDE ( [Remote Postings], [Postings] )
+// Format: Percentage, 1 decimal.
+
+Open Postings =
+CALCULATE ( [Postings], fact_posting[is_closed] = 0 )
+
+// ---------------------------------------------------------------- Lifetime
+
+Closed Postings With Days =
+COUNT ( fact_posting[days_open] )
+// COUNT skips blanks, and days_open is blank unless the posting closed and has a posted date.
+
+Median Days Open =
+VAR ClosedWithDays =
+    FILTER ( fact_posting, NOT ISBLANK ( fact_posting[days_open] ) )
+RETURN
+    MEDIANX ( ClosedWithDays, fact_posting[days_open] )
+// Format: Decimal, 1 place. MEDIAN ( fact_posting[days_open] ) gives the same result;
+// MEDIANX shows the iterator pattern and lets you change the filter.
+
+// ---------------------------------------------------------------- Skills (through the bridge)
+
+Postings with Skill =
+CALCULATE ( [Postings], bridge_posting_skill )
+// The bridge table as a CALCULATE filter keeps only fact rows that have a visible bridge row.
+// The visible bridge rows are already filtered by dim_skill (skill slicer or axis) and by
+// fact_posting (role family, seniority). This works with single-direction relationships.
+// Same number, counted on the bridge instead:
+//   DISTINCTCOUNT ( bridge_posting_skill[posting_key] )
+
+Skill Share of Postings =
+DIVIDE ( [Postings with Skill], [Described Postings] )
+// A skill filter does not reach fact_posting (single direction), so the denominator stays
+// "all described postings in this role family and seniority". With no skill in context this
+// returns the share of described postings that mention at least one skill.
+// Format: Percentage, 1 decimal.
+
+Skill Share Entry =
+CALCULATE (
+    [Skill Share of Postings],
+    fact_posting[seniority] IN { "Entry level", "Intern" }
+)
+
+Skill Share Senior =
+CALCULATE ( [Skill Share of Postings], fact_posting[seniority] = "Senior" )
+
+Skill Share Entry minus Senior =
+VAR EntryDen =
+    CALCULATE ( [Described Postings], fact_posting[seniority] IN { "Entry level", "Intern" } )
+VAR SeniorDen =
+    CALCULATE ( [Described Postings], fact_posting[seniority] = "Senior" )
+VAR EntryShare = [Skill Share Entry]
+VAR SeniorShare = [Skill Share Senior]
+RETURN
+    IF (
+        EntryDen > 0 && SeniorDen > 0
+            && NOT ( ISBLANK ( EntryShare ) && ISBLANK ( SeniorShare ) ),
+        COALESCE ( EntryShare, 0 ) - COALESCE ( SeniorShare, 0 )
+    )
+// Positive: entry-level postings ask for the skill more often than senior postings.
+// Test the denominators, not the shares. A share is BLANK when no posting in that group mentions
+// the skill, and the true share is then 0. Testing the shares would hide those bars. With a
+// role_family slicer that hides 17 skill and role family pairs, for example Analytics,
+// Causal inference (entry 0.0%, senior 9.8%, gap -9.8 points).
+// BLANK when either group has no described postings, or when neither group mentions the skill.
+// Both CALCULATEs replace any seniority filter, so a seniority slicer does not change this measure.
+// Format: Percentage, 1 decimal (it reads as percentage points).
+
+// ---------------------------------------------------------------- Top N skills
+
+// First create the parameter table with Modeling > New table:
+//   TopN = GENERATESERIES ( 5, 25, 5 )
+// It has one column, 'TopN'[Value]. Put it in a single-select slicer.
+// Quote the table name in DAX: TOPN is also a DAX function, so TopN[Value] does not parse.
+
+Top N Value =
+SELECTEDVALUE ( 'TopN'[Value], 10 )
+// 10 when nothing or more than one value is selected.
+
+Skill Rank =
+IF (
+    ISINSCOPE ( dim_skill[skill] ),
+    RANKX (
+        ALLSELECTED ( dim_skill[skill] ),
+        [Skill Share of Postings],
+        ,
+        DESC,
+        DENSE
+    )
+)
+// ALLSELECTED drops the per-row skill filter of the visual but keeps slicers (for example category),
+// so the rank is among the skills the user can see. Ties share a rank (DENSE).
+
+Top N Skill Share =
+VAR N = [Top N Value]
+RETURN
+    IF (
+        ISINSCOPE ( dim_skill[skill] ) && [Skill Rank] <= N,
+        [Skill Share of Postings]
+    )
+// Blank for skills outside the top N, so the bar chart hides them.
+
+// ---------------------------------------------------------------- Inactive date relationships
+
+Postings by First Seen =
+CALCULATE (
+    [Postings],
+    USERELATIONSHIP ( fact_posting[first_seen_date], dim_date[date] )
+)
+
+Postings by Last Seen =
+CALCULATE (
+    [Postings],
+    USERELATIONSHIP ( fact_posting[last_seen_date], dim_date[date] )
+)
+// dim_date to posted_on is the active relationship. These two switch to the inactive ones.

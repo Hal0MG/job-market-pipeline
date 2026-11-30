@@ -1,0 +1,4226 @@
+{
+ "Python": {
+  "category": "Language",
+  "pattern": "\\bpython\\b",
+  "samples": [
+   {
+    "posting_id": "greenhouse:8658742002",
+    "start": 4270,
+    "length": 326,
+    "match": "python"
+   },
+   {
+    "posting_id": "greenhouse:4331550006",
+    "start": 929,
+    "length": 312,
+    "match": "python"
+   },
+   {
+    "posting_id": "greenhouse:5456488008",
+    "start": 5859,
+    "length": 326,
+    "match": "python"
+   },
+   {
+    "posting_id": "greenhouse:7799326003",
+    "start": 1855,
+    "length": 326,
+    "match": "python"
+   },
+   {
+    "posting_id": "lever:8f06f221-8777-4a4d-b035-40882db5f4a0",
+    "start": 3551,
+    "length": 326,
+    "match": "python"
+   },
+   {
+    "posting_id": "greenhouse:4655740006",
+    "start": 1885,
+    "length": 326,
+    "match": "python"
+   },
+   {
+    "posting_id": "greenhouse:8139696",
+    "start": 3256,
+    "length": 326,
+    "match": "python"
+   },
+   {
+    "posting_id": "greenhouse:4870372101",
+    "start": 2639,
+    "length": 326,
+    "match": "python"
+   },
+   {
+    "posting_id": "greenhouse:4404387009",
+    "start": 902,
+    "length": 326,
+    "match": "python"
+   },
+   {
+    "posting_id": "greenhouse:8014258",
+    "start": 2095,
+    "length": 326,
+    "match": "python"
+   },
+   {
+    "posting_id": "ashby:c295e1bc-e188-4da9-a9c3-fb7d430087e4",
+    "start": 1889,
+    "length": 326,
+    "match": "python"
+   },
+   {
+    "posting_id": "greenhouse:8240307",
+    "start": 2545,
+    "length": 326,
+    "match": "python"
+   },
+   {
+    "posting_id": "greenhouse:7595715003",
+    "start": 2609,
+    "length": 326,
+    "match": "python"
+   },
+   {
+    "posting_id": "greenhouse:8509534002",
+    "start": 2656,
+    "length": 326,
+    "match": "python"
+   },
+   {
+    "posting_id": "greenhouse:5357947008",
+    "start": 4804,
+    "length": 326,
+    "match": "python"
+   }
+  ]
+ },
+ "SQL": {
+  "category": "Language",
+  "pattern": "\\bsql\\b",
+  "samples": [
+   {
+    "posting_id": "greenhouse:8658742002",
+    "start": 4495,
+    "length": 323,
+    "match": "sql"
+   },
+   {
+    "posting_id": "greenhouse:4331550006",
+    "start": 902,
+    "length": 323,
+    "match": "sql"
+   },
+   {
+    "posting_id": "greenhouse:5456488008",
+    "start": 5869,
+    "length": 323,
+    "match": "sql"
+   },
+   {
+    "posting_id": "ashby:c295e1bc-e188-4da9-a9c3-fb7d430087e4",
+    "start": 1904,
+    "length": 323,
+    "match": "sql"
+   },
+   {
+    "posting_id": "greenhouse:8240307",
+    "start": 4491,
+    "length": 323,
+    "match": "sql"
+   },
+   {
+    "posting_id": "greenhouse:5396611008",
+    "start": 1964,
+    "length": 323,
+    "match": "sql"
+   },
+   {
+    "posting_id": "greenhouse:5357947008",
+    "start": 2336,
+    "length": 323,
+    "match": "sql"
+   },
+   {
+    "posting_id": "greenhouse:8055515",
+    "start": 1944,
+    "length": 323,
+    "match": "sql"
+   },
+   {
+    "posting_id": "greenhouse:8193718",
+    "start": 3101,
+    "length": 323,
+    "match": "sql"
+   },
+   {
+    "posting_id": "greenhouse:8120300",
+    "start": 2938,
+    "length": 323,
+    "match": "sql"
+   },
+   {
+    "posting_id": "greenhouse:8195874",
+    "start": 1861,
+    "length": 323,
+    "match": "sql"
+   },
+   {
+    "posting_id": "lever:7db1b1c8-a51f-4824-9f22-acea18add753",
+    "start": 3028,
+    "length": 323,
+    "match": "sql"
+   },
+   {
+    "posting_id": "lever:36722fbd-2705-4beb-83aa-1884068eaa09",
+    "start": 153,
+    "length": 323,
+    "match": "sql"
+   },
+   {
+    "posting_id": "lever:6f53a5e0-4c3e-4722-8d62-adf0e7e3c355",
+    "start": 1906,
+    "length": 323,
+    "match": "sql"
+   },
+   {
+    "posting_id": "smartrecruiters:744000156504349",
+    "start": 2088,
+    "length": 323,
+    "match": "sql"
+   }
+  ]
+ },
+ "R": {
+  "category": "Language",
+  "pattern": "(\\br programming|\\br\\b ?[/(]|\\(r\\)|\\bin r\\b|\\br studio|\\brstudio)",
+  "samples": [
+   {
+    "posting_id": "greenhouse:8193718",
+    "start": 3176,
+    "length": 324,
+    "match": "in r"
+   },
+   {
+    "posting_id": "lever:8d7b925f-c1f5-4112-bb74-e4d4d9201ee9",
+    "start": 2358,
+    "length": 324,
+    "match": "in r"
+   },
+   {
+    "posting_id": "greenhouse:7957771",
+    "start": 1115,
+    "length": 324,
+    "match": "in r"
+   },
+   {
+    "posting_id": "lever:265bed8f-1d77-462c-b7ab-b82c4b129bd0",
+    "start": 446,
+    "length": 328,
+    "match": "r studio"
+   },
+   {
+    "posting_id": "lever:2d8f9d0f-9218-4936-8f39-dfb729db830b",
+    "start": 1619,
+    "length": 324,
+    "match": "in r"
+   },
+   {
+    "posting_id": "greenhouse:8220072",
+    "start": 2729,
+    "length": 322,
+    "match": "r/"
+   },
+   {
+    "posting_id": "greenhouse:8010075003",
+    "start": 4255,
+    "length": 323,
+    "match": "r /"
+   },
+   {
+    "posting_id": "greenhouse:5046298008",
+    "start": 1557,
+    "length": 299,
+    "match": "in r"
+   },
+   {
+    "posting_id": "greenhouse:8936564002",
+    "start": 94,
+    "length": 324,
+    "match": "in r"
+   },
+   {
+    "posting_id": "greenhouse:4706625005",
+    "start": 2787,
+    "length": 324,
+    "match": "in r"
+   },
+   {
+    "posting_id": "lever:a288469c-7e6c-40c9-9a68-b680bbd06e86",
+    "start": 329,
+    "length": 322,
+    "match": "r/"
+   },
+   {
+    "posting_id": "lever:28e42529-c4e2-4f49-9074-86fac0dceb52",
+    "start": 853,
+    "length": 323,
+    "match": "(r)"
+   },
+   {
+    "posting_id": "greenhouse:4702047005",
+    "start": 2438,
+    "length": 324,
+    "match": "in r"
+   },
+   {
+    "posting_id": "ashby:ab7ea47a-c9af-4d2d-9ba3-002a556a7686",
+    "start": 2527,
+    "length": 324,
+    "match": "in r"
+   },
+   {
+    "posting_id": "ashby:d1c3d4eb-dfa2-4973-a975-2b91430576f9",
+    "start": 1428,
+    "length": 322,
+    "match": "r/"
+   }
+  ]
+ },
+ "Scala": {
+  "category": "Language",
+  "pattern": "\\bscala\\b",
+  "samples": [
+   {
+    "posting_id": "greenhouse:8658742002",
+    "start": 4290,
+    "length": 325,
+    "match": "scala"
+   },
+   {
+    "posting_id": "greenhouse:8509534002",
+    "start": 2664,
+    "length": 325,
+    "match": "scala"
+   },
+   {
+    "posting_id": "greenhouse:8658744002",
+    "start": 4290,
+    "length": 325,
+    "match": "scala"
+   },
+   {
+    "posting_id": "lever:ed101eda-27e3-4cfa-83c0-0474a483dd3e",
+    "start": 3383,
+    "length": 325,
+    "match": "scala"
+   },
+   {
+    "posting_id": "greenhouse:7588472",
+    "start": 1564,
+    "length": 325,
+    "match": "scala"
+   },
+   {
+    "posting_id": "ashby:22c64819-67fc-48d0-b206-5b41d370f6a5",
+    "start": 2873,
+    "length": 325,
+    "match": "scala"
+   },
+   {
+    "posting_id": "greenhouse:8130355",
+    "start": 4621,
+    "length": 325,
+    "match": "scala"
+   },
+   {
+    "posting_id": "greenhouse:4018404009",
+    "start": 3269,
+    "length": 325,
+    "match": "scala"
+   },
+   {
+    "posting_id": "greenhouse:7322599002",
+    "start": 2412,
+    "length": 325,
+    "match": "scala"
+   },
+   {
+    "posting_id": "lever:69e63713-1e74-4280-863f-259f2e27625f",
+    "start": 1912,
+    "length": 325,
+    "match": "scala"
+   },
+   {
+    "posting_id": "greenhouse:8224032",
+    "start": 4291,
+    "length": 325,
+    "match": "scala"
+   },
+   {
+    "posting_id": "lever:23094392-19ae-42a4-adf0-fbb23ea1a0ab",
+    "start": 2282,
+    "length": 325,
+    "match": "scala"
+   },
+   {
+    "posting_id": "greenhouse:8036123003",
+    "start": 3091,
+    "length": 325,
+    "match": "scala"
+   },
+   {
+    "posting_id": "lever:8f1ae609-c8a3-4f8b-8fb6-a91454e0ac7a",
+    "start": 1756,
+    "length": 325,
+    "match": "scala"
+   },
+   {
+    "posting_id": "greenhouse:7795796003",
+    "start": 3555,
+    "length": 325,
+    "match": "scala"
+   }
+  ]
+ },
+ "Excel": {
+  "category": "BI & Reporting",
+  "pattern": "\\bexcel\\b",
+  "samples": [
+   {
+    "posting_id": "greenhouse:5456488008",
+    "start": 5915,
+    "length": 325,
+    "match": "excel"
+   },
+   {
+    "posting_id": "lever:be908eda-1ae9-4563-9252-fe9b35df61d4",
+    "start": 2844,
+    "length": 325,
+    "match": "excel"
+   },
+   {
+    "posting_id": "greenhouse:5396611008",
+    "start": 1891,
+    "length": 325,
+    "match": "excel"
+   },
+   {
+    "posting_id": "greenhouse:8509534002",
+    "start": 4699,
+    "length": 325,
+    "match": "excel"
+   },
+   {
+    "posting_id": "greenhouse:8193718",
+    "start": 3292,
+    "length": 325,
+    "match": "excel"
+   },
+   {
+    "posting_id": "greenhouse:8120300",
+    "start": 2913,
+    "length": 325,
+    "match": "excel"
+   },
+   {
+    "posting_id": "greenhouse:5468601008",
+    "start": 3993,
+    "length": 325,
+    "match": "excel"
+   },
+   {
+    "posting_id": "lever:aed301dd-8e74-45ad-993e-56b1f740402a",
+    "start": 2963,
+    "length": 325,
+    "match": "excel"
+   },
+   {
+    "posting_id": "smartrecruiters:3743990016356816",
+    "start": 2797,
+    "length": 325,
+    "match": "excel"
+   },
+   {
+    "posting_id": "lever:8f0d6bb4-903a-4deb-8689-2f72e8b3e171",
+    "start": 1509,
+    "length": 325,
+    "match": "excel"
+   },
+   {
+    "posting_id": "greenhouse:5251959008",
+    "start": 1835,
+    "length": 325,
+    "match": "excel"
+   },
+   {
+    "posting_id": "greenhouse:8881549002",
+    "start": 990,
+    "length": 325,
+    "match": "excel"
+   },
+   {
+    "posting_id": "greenhouse:8944368002",
+    "start": 3733,
+    "length": 325,
+    "match": "excel"
+   },
+   {
+    "posting_id": "greenhouse:4261859009",
+    "start": 4321,
+    "length": 325,
+    "match": "excel"
+   },
+   {
+    "posting_id": "smartrecruiters:3743990016786746",
+    "start": 2321,
+    "length": 325,
+    "match": "excel"
+   }
+  ]
+ },
+ "Tableau": {
+  "category": "BI & Reporting",
+  "pattern": "\\btableau\\b",
+  "samples": [
+   {
+    "posting_id": "greenhouse:5396611008",
+    "start": 3108,
+    "length": 327,
+    "match": "tableau"
+   },
+   {
+    "posting_id": "lever:bef55e9f-f2d1-467f-83cf-9d1a3af52373",
+    "start": 2998,
+    "length": 327,
+    "match": "tableau"
+   },
+   {
+    "posting_id": "greenhouse:6250795004",
+    "start": 2903,
+    "length": 327,
+    "match": "tableau"
+   },
+   {
+    "posting_id": "greenhouse:4867174101",
+    "start": 2634,
+    "length": 327,
+    "match": "tableau"
+   },
+   {
+    "posting_id": "greenhouse:8394417",
+    "start": 4040,
+    "length": 327,
+    "match": "tableau"
+   },
+   {
+    "posting_id": "greenhouse:8337180",
+    "start": 2578,
+    "length": 327,
+    "match": "tableau"
+   },
+   {
+    "posting_id": "greenhouse:7975755",
+    "start": 4114,
+    "length": 327,
+    "match": "tableau"
+   },
+   {
+    "posting_id": "greenhouse:8948347002",
+    "start": 1240,
+    "length": 327,
+    "match": "tableau"
+   },
+   {
+    "posting_id": "greenhouse:8635066002",
+    "start": 2700,
+    "length": 327,
+    "match": "tableau"
+   },
+   {
+    "posting_id": "greenhouse:4473110009",
+    "start": 2069,
+    "length": 327,
+    "match": "tableau"
+   },
+   {
+    "posting_id": "smartrecruiters:744000161170961",
+    "start": 4788,
+    "length": 327,
+    "match": "tableau"
+   },
+   {
+    "posting_id": "greenhouse:5993678004",
+    "start": 3524,
+    "length": 327,
+    "match": "tableau"
+   },
+   {
+    "posting_id": "greenhouse:4855010101",
+    "start": 2634,
+    "length": 327,
+    "match": "tableau"
+   },
+   {
+    "posting_id": "lever:1d6cc1e2-c325-45e1-a954-2c6476498c07",
+    "start": 2521,
+    "length": 327,
+    "match": "tableau"
+   },
+   {
+    "posting_id": "lever:103248b7-92c4-40ad-a4fb-3ea82b1cf95d",
+    "start": 7769,
+    "length": 327,
+    "match": "tableau"
+   }
+  ]
+ },
+ "Power BI": {
+  "category": "BI & Reporting",
+  "pattern": "\\bpower ?bi\\b",
+  "samples": [
+   {
+    "posting_id": "greenhouse:5456488008",
+    "start": 6137,
+    "length": 328,
+    "match": "power bi"
+   },
+   {
+    "posting_id": "greenhouse:5396611008",
+    "start": 1827,
+    "length": 328,
+    "match": "power bi"
+   },
+   {
+    "posting_id": "lever:aed301dd-8e74-45ad-993e-56b1f740402a",
+    "start": 2949,
+    "length": 328,
+    "match": "power bi"
+   },
+   {
+    "posting_id": "smartrecruiters:744000156504349",
+    "start": 1456,
+    "length": 328,
+    "match": "power bi"
+   },
+   {
+    "posting_id": "lever:bef55e9f-f2d1-467f-83cf-9d1a3af52373",
+    "start": 3009,
+    "length": 327,
+    "match": "powerbi"
+   },
+   {
+    "posting_id": "greenhouse:6250795004",
+    "start": 2912,
+    "length": 328,
+    "match": "power bi"
+   },
+   {
+    "posting_id": "greenhouse:4867174101",
+    "start": 2643,
+    "length": 327,
+    "match": "powerbi"
+   },
+   {
+    "posting_id": "greenhouse:8944368002",
+    "start": 3255,
+    "length": 327,
+    "match": "powerbi"
+   },
+   {
+    "posting_id": "greenhouse:7975755",
+    "start": 4123,
+    "length": 328,
+    "match": "power bi"
+   },
+   {
+    "posting_id": "greenhouse:8948347002",
+    "start": 1249,
+    "length": 328,
+    "match": "power bi"
+   },
+   {
+    "posting_id": "greenhouse:4473110009",
+    "start": 2078,
+    "length": 328,
+    "match": "power bi"
+   },
+   {
+    "posting_id": "smartrecruiters:744000161170961",
+    "start": 4799,
+    "length": 328,
+    "match": "power bi"
+   },
+   {
+    "posting_id": "greenhouse:5993678004",
+    "start": 3533,
+    "length": 328,
+    "match": "power bi"
+   },
+   {
+    "posting_id": "lever:09ef11c6-ef06-4a55-b62d-053aedabc58a",
+    "start": 0,
+    "length": 189,
+    "match": "power bi"
+   },
+   {
+    "posting_id": "greenhouse:4855010101",
+    "start": 2643,
+    "length": 327,
+    "match": "powerbi"
+   }
+  ]
+ },
+ "Looker": {
+  "category": "BI & Reporting",
+  "pattern": "\\blooker\\b",
+  "samples": [
+   {
+    "posting_id": "lever:e54ea55b-c580-47b9-a8fc-c0af6b5ff93a",
+    "start": 3019,
+    "length": 326,
+    "match": "looker"
+   },
+   {
+    "posting_id": "ashby:c1c15bf2-7f3e-4a3e-9f28-d2429c2a1aea",
+    "start": 5986,
+    "length": 326,
+    "match": "looker"
+   },
+   {
+    "posting_id": "greenhouse:8193718",
+    "start": 3699,
+    "length": 326,
+    "match": "looker"
+   },
+   {
+    "posting_id": "greenhouse:8195874",
+    "start": 3232,
+    "length": 326,
+    "match": "looker"
+   },
+   {
+    "posting_id": "greenhouse:6250795004",
+    "start": 2925,
+    "length": 326,
+    "match": "looker"
+   },
+   {
+    "posting_id": "greenhouse:8944368002",
+    "start": 3239,
+    "length": 326,
+    "match": "looker"
+   },
+   {
+    "posting_id": "lever:27d51998-914d-49d5-82a3-a4c6349a80ec",
+    "start": 3019,
+    "length": 326,
+    "match": "looker"
+   },
+   {
+    "posting_id": "greenhouse:8948347002",
+    "start": 1262,
+    "length": 326,
+    "match": "looker"
+   },
+   {
+    "posting_id": "greenhouse:4473110009",
+    "start": 2091,
+    "length": 326,
+    "match": "looker"
+   },
+   {
+    "posting_id": "greenhouse:6129669",
+    "start": 2336,
+    "length": 326,
+    "match": "looker"
+   },
+   {
+    "posting_id": "greenhouse:5484936008",
+    "start": 1643,
+    "length": 326,
+    "match": "looker"
+   },
+   {
+    "posting_id": "greenhouse:5020371101",
+    "start": 3378,
+    "length": 326,
+    "match": "looker"
+   },
+   {
+    "posting_id": "greenhouse:4018404009",
+    "start": 673,
+    "length": 326,
+    "match": "looker"
+   },
+   {
+    "posting_id": "greenhouse:8300025",
+    "start": 3844,
+    "length": 326,
+    "match": "looker"
+   },
+   {
+    "posting_id": "ashby:2755d9fa-1fa6-4e71-8e23-ede57689845b",
+    "start": 7557,
+    "length": 326,
+    "match": "looker"
+   }
+  ]
+ },
+ "Dashboards": {
+  "category": "BI & Reporting",
+  "pattern": "\\bdashboard",
+  "samples": [
+   {
+    "posting_id": "greenhouse:5396611008",
+    "start": 2957,
+    "length": 329,
+    "match": "dashboard"
+   },
+   {
+    "posting_id": "lever:25586791-17ed-4789-8663-8ae6c2d00be8",
+    "start": 0,
+    "length": 317,
+    "match": "dashboard"
+   },
+   {
+    "posting_id": "greenhouse:8193718",
+    "start": 2138,
+    "length": 329,
+    "match": "dashboard"
+   },
+   {
+    "posting_id": "greenhouse:8195874",
+    "start": 1917,
+    "length": 329,
+    "match": "dashboard"
+   },
+   {
+    "posting_id": "lever:36722fbd-2705-4beb-83aa-1884068eaa09",
+    "start": 406,
+    "length": 329,
+    "match": "dashboard"
+   },
+   {
+    "posting_id": "smartrecruiters:744000156504349",
+    "start": 2761,
+    "length": 329,
+    "match": "dashboard"
+   },
+   {
+    "posting_id": "smartrecruiters:3743990016356816",
+    "start": 1938,
+    "length": 329,
+    "match": "dashboard"
+   },
+   {
+    "posting_id": "greenhouse:6250795004",
+    "start": 1459,
+    "length": 329,
+    "match": "dashboard"
+   },
+   {
+    "posting_id": "greenhouse:5251959008",
+    "start": 1351,
+    "length": 329,
+    "match": "dashboard"
+   },
+   {
+    "posting_id": "greenhouse:8394417",
+    "start": 2479,
+    "length": 329,
+    "match": "dashboard"
+   },
+   {
+    "posting_id": "greenhouse:7975755",
+    "start": 2549,
+    "length": 329,
+    "match": "dashboard"
+   },
+   {
+    "posting_id": "greenhouse:8003170003",
+    "start": 1845,
+    "length": 329,
+    "match": "dashboard"
+   },
+   {
+    "posting_id": "lever:a0f82fc8-cacd-446e-8fcf-b51d17f2f1e2",
+    "start": 0,
+    "length": 317,
+    "match": "dashboard"
+   },
+   {
+    "posting_id": "greenhouse:8948347002",
+    "start": 1197,
+    "length": 329,
+    "match": "dashboard"
+   },
+   {
+    "posting_id": "smartrecruiters:744000162094499",
+    "start": 5395,
+    "length": 329,
+    "match": "dashboard"
+   }
+  ]
+ },
+ "AWS": {
+  "category": "Cloud & Warehouse",
+  "pattern": "(\\baws\\b|amazon web services|\\bredshift\\b|\\bs3\\b)",
+  "samples": [
+   {
+    "posting_id": "greenhouse:8139696",
+    "start": 3482,
+    "length": 323,
+    "match": "aws"
+   },
+   {
+    "posting_id": "greenhouse:4870372101",
+    "start": 2756,
+    "length": 323,
+    "match": "aws"
+   },
+   {
+    "posting_id": "greenhouse:4404387009",
+    "start": 962,
+    "length": 323,
+    "match": "aws"
+   },
+   {
+    "posting_id": "greenhouse:8240307",
+    "start": 4937,
+    "length": 339,
+    "match": "amazon web services"
+   },
+   {
+    "posting_id": "lever:56f66a9d-8766-40bd-91bc-3be14ba8cd72",
+    "start": 2593,
+    "length": 323,
+    "match": "aws"
+   },
+   {
+    "posting_id": "greenhouse:4870365101",
+    "start": 2756,
+    "length": 323,
+    "match": "aws"
+   },
+   {
+    "posting_id": "greenhouse:8120300",
+    "start": 3978,
+    "length": 323,
+    "match": "aws"
+   },
+   {
+    "posting_id": "lever:6f53a5e0-4c3e-4722-8d62-adf0e7e3c355",
+    "start": 2815,
+    "length": 323,
+    "match": "aws"
+   },
+   {
+    "posting_id": "greenhouse:8868497002",
+    "start": 2157,
+    "length": 323,
+    "match": "aws"
+   },
+   {
+    "posting_id": "ashby:39d059a8-d925-4f5c-9c8e-9458d2fd3254",
+    "start": 4998,
+    "length": 323,
+    "match": "aws"
+   },
+   {
+    "posting_id": "greenhouse:6250795004",
+    "start": 3887,
+    "length": 323,
+    "match": "aws"
+   },
+   {
+    "posting_id": "greenhouse:5485712008",
+    "start": 4788,
+    "length": 323,
+    "match": "aws"
+   },
+   {
+    "posting_id": "greenhouse:4749787007",
+    "start": 3921,
+    "length": 323,
+    "match": "aws"
+   },
+   {
+    "posting_id": "lever:84d9b745-27d3-46f8-ad42-9305c868e932",
+    "start": 1087,
+    "length": 323,
+    "match": "aws"
+   },
+   {
+    "posting_id": "lever:d79d77e6-a441-4874-9fa6-e0558857a669",
+    "start": 3407,
+    "length": 339,
+    "match": "amazon web services"
+   }
+  ]
+ },
+ "GCP / BigQuery": {
+  "category": "Cloud & Warehouse",
+  "pattern": "(\\bgcp\\b|google cloud|bigquery)",
+  "samples": [
+   {
+    "posting_id": "greenhouse:4870372101",
+    "start": 2773,
+    "length": 332,
+    "match": "google cloud"
+   },
+   {
+    "posting_id": "greenhouse:8014258",
+    "start": 2471,
+    "length": 323,
+    "match": "gcp"
+   },
+   {
+    "posting_id": "greenhouse:8240307",
+    "start": 4912,
+    "length": 332,
+    "match": "google cloud"
+   },
+   {
+    "posting_id": "greenhouse:5396611008",
+    "start": 1905,
+    "length": 328,
+    "match": "bigquery"
+   },
+   {
+    "posting_id": "greenhouse:6229112004",
+    "start": 2419,
+    "length": 323,
+    "match": "gcp"
+   },
+   {
+    "posting_id": "greenhouse:4870365101",
+    "start": 2773,
+    "length": 332,
+    "match": "google cloud"
+   },
+   {
+    "posting_id": "greenhouse:8120300",
+    "start": 3957,
+    "length": 332,
+    "match": "google cloud"
+   },
+   {
+    "posting_id": "lever:36722fbd-2705-4beb-83aa-1884068eaa09",
+    "start": 1584,
+    "length": 328,
+    "match": "bigquery"
+   },
+   {
+    "posting_id": "lever:6f53a5e0-4c3e-4722-8d62-adf0e7e3c355",
+    "start": 2830,
+    "length": 332,
+    "match": "google cloud"
+   },
+   {
+    "posting_id": "greenhouse:6250795004",
+    "start": 3826,
+    "length": 332,
+    "match": "google cloud"
+   },
+   {
+    "posting_id": "greenhouse:6229244004",
+    "start": 2419,
+    "length": 323,
+    "match": "gcp"
+   },
+   {
+    "posting_id": "greenhouse:6229115004",
+    "start": 2419,
+    "length": 323,
+    "match": "gcp"
+   },
+   {
+    "posting_id": "greenhouse:4749787007",
+    "start": 3933,
+    "length": 323,
+    "match": "gcp"
+   },
+   {
+    "posting_id": "lever:477c78ff-fdb5-4cde-b2ee-328b88c4f004",
+    "start": 1627,
+    "length": 328,
+    "match": "bigquery"
+   },
+   {
+    "posting_id": "greenhouse:5257468007",
+    "start": 285,
+    "length": 332,
+    "match": "google cloud"
+   }
+  ]
+ },
+ "Azure": {
+  "category": "Cloud & Warehouse",
+  "pattern": "\\bazure\\b",
+  "samples": [
+   {
+    "posting_id": "greenhouse:4404387009",
+    "start": 1681,
+    "length": 325,
+    "match": "azure"
+   },
+   {
+    "posting_id": "greenhouse:5396611008",
+    "start": 1969,
+    "length": 325,
+    "match": "azure"
+   },
+   {
+    "posting_id": "greenhouse:8120300",
+    "start": 3971,
+    "length": 325,
+    "match": "azure"
+   },
+   {
+    "posting_id": "lever:6f53a5e0-4c3e-4722-8d62-adf0e7e3c355",
+    "start": 2820,
+    "length": 325,
+    "match": "azure"
+   },
+   {
+    "posting_id": "greenhouse:8265693",
+    "start": 2182,
+    "length": 325,
+    "match": "azure"
+   },
+   {
+    "posting_id": "lever:8f0d6bb4-903a-4deb-8689-2f72e8b3e171",
+    "start": 2389,
+    "length": 325,
+    "match": "azure"
+   },
+   {
+    "posting_id": "greenhouse:6250795004",
+    "start": 3892,
+    "length": 325,
+    "match": "azure"
+   },
+   {
+    "posting_id": "lever:2d2a92e6-7ebc-4b9a-a19d-8f681147d8da",
+    "start": 3416,
+    "length": 325,
+    "match": "azure"
+   },
+   {
+    "posting_id": "greenhouse:4749787007",
+    "start": 3926,
+    "length": 325,
+    "match": "azure"
+   },
+   {
+    "posting_id": "lever:84d9b745-27d3-46f8-ad42-9305c868e932",
+    "start": 1092,
+    "length": 325,
+    "match": "azure"
+   },
+   {
+    "posting_id": "greenhouse:5267225007",
+    "start": 4889,
+    "length": 325,
+    "match": "azure"
+   },
+   {
+    "posting_id": "greenhouse:8654662002",
+    "start": 3655,
+    "length": 325,
+    "match": "azure"
+   },
+   {
+    "posting_id": "greenhouse:5491257008",
+    "start": 1825,
+    "length": 325,
+    "match": "azure"
+   },
+   {
+    "posting_id": "greenhouse:4239783009",
+    "start": 446,
+    "length": 325,
+    "match": "azure"
+   },
+   {
+    "posting_id": "greenhouse:5155827008",
+    "start": 1769,
+    "length": 325,
+    "match": "azure"
+   }
+  ]
+ },
+ "Snowflake": {
+  "category": "Cloud & Warehouse",
+  "pattern": "\\bsnowflake\\b",
+  "samples": [
+   {
+    "posting_id": "lever:36722fbd-2705-4beb-83aa-1884068eaa09",
+    "start": 1573,
+    "length": 329,
+    "match": "snowflake"
+   },
+   {
+    "posting_id": "greenhouse:8868497002",
+    "start": 2162,
+    "length": 329,
+    "match": "snowflake"
+   },
+   {
+    "posting_id": "greenhouse:5485712008",
+    "start": 776,
+    "length": 329,
+    "match": "snowflake"
+   },
+   {
+    "posting_id": "greenhouse:8383665",
+    "start": 2723,
+    "length": 329,
+    "match": "snowflake"
+   },
+   {
+    "posting_id": "greenhouse:8694609002",
+    "start": 3065,
+    "length": 329,
+    "match": "snowflake"
+   },
+   {
+    "posting_id": "greenhouse:5257468007",
+    "start": 402,
+    "length": 329,
+    "match": "snowflake"
+   },
+   {
+    "posting_id": "greenhouse:4473110009",
+    "start": 2031,
+    "length": 329,
+    "match": "snowflake"
+   },
+   {
+    "posting_id": "greenhouse:8654662002",
+    "start": 2575,
+    "length": 329,
+    "match": "snowflake"
+   },
+   {
+    "posting_id": "greenhouse:8273875",
+    "start": 1098,
+    "length": 329,
+    "match": "snowflake"
+   },
+   {
+    "posting_id": "ashby:b1ada97f-73f7-492e-89b7-150ebd49ad55",
+    "start": 2455,
+    "length": 329,
+    "match": "snowflake"
+   },
+   {
+    "posting_id": "greenhouse:8141246",
+    "start": 3161,
+    "length": 329,
+    "match": "snowflake"
+   },
+   {
+    "posting_id": "greenhouse:6189378004",
+    "start": 3411,
+    "length": 329,
+    "match": "snowflake"
+   },
+   {
+    "posting_id": "greenhouse:7794964",
+    "start": 3456,
+    "length": 329,
+    "match": "snowflake"
+   },
+   {
+    "posting_id": "ashby:d5090b17-8b58-42ee-afa6-fd9162e55372",
+    "start": 3768,
+    "length": 329,
+    "match": "snowflake"
+   },
+   {
+    "posting_id": "greenhouse:8129789",
+    "start": 1414,
+    "length": 329,
+    "match": "snowflake"
+   }
+  ]
+ },
+ "Databricks": {
+  "category": "Cloud & Warehouse",
+  "pattern": "\\bdatabricks\\b",
+  "samples": [
+   {
+    "posting_id": "greenhouse:8509534002",
+    "start": 0,
+    "length": 181,
+    "match": "databricks"
+   },
+   {
+    "posting_id": "greenhouse:8055515",
+    "start": 2864,
+    "length": 330,
+    "match": "databricks"
+   },
+   {
+    "posting_id": "greenhouse:8120300",
+    "start": 3939,
+    "length": 330,
+    "match": "databricks"
+   },
+   {
+    "posting_id": "lever:1c6deb27-c035-4540-bcf3-09a796443536",
+    "start": 0,
+    "length": 222,
+    "match": "databricks"
+   },
+   {
+    "posting_id": "lever:8f0d6bb4-903a-4deb-8689-2f72e8b3e171",
+    "start": 2378,
+    "length": 330,
+    "match": "databricks"
+   },
+   {
+    "posting_id": "greenhouse:8560772002",
+    "start": 0,
+    "length": 236,
+    "match": "databricks"
+   },
+   {
+    "posting_id": "greenhouse:8654662002",
+    "start": 3496,
+    "length": 330,
+    "match": "databricks"
+   },
+   {
+    "posting_id": "greenhouse:4239783009",
+    "start": 399,
+    "length": 330,
+    "match": "databricks"
+   },
+   {
+    "posting_id": "greenhouse:5155827008",
+    "start": 3845,
+    "length": 330,
+    "match": "databricks"
+   },
+   {
+    "posting_id": "greenhouse:4005817009",
+    "start": 2553,
+    "length": 330,
+    "match": "databricks"
+   },
+   {
+    "posting_id": "greenhouse:4757047005",
+    "start": 5430,
+    "length": 330,
+    "match": "databricks"
+   },
+   {
+    "posting_id": "greenhouse:8906245002",
+    "start": 3336,
+    "length": 330,
+    "match": "databricks"
+   },
+   {
+    "posting_id": "greenhouse:7588472",
+    "start": 2594,
+    "length": 330,
+    "match": "databricks"
+   },
+   {
+    "posting_id": "greenhouse:7794964",
+    "start": 3444,
+    "length": 330,
+    "match": "databricks"
+   },
+   {
+    "posting_id": "greenhouse:8910327002",
+    "start": 4441,
+    "length": 330,
+    "match": "databricks"
+   }
+  ]
+ },
+ "Spark": {
+  "category": "Data Engineering",
+  "pattern": "(\\bspark\\b|pyspark)",
+  "samples": [
+   {
+    "posting_id": "greenhouse:8139696",
+    "start": 3799,
+    "length": 325,
+    "match": "spark"
+   },
+   {
+    "posting_id": "lever:be908eda-1ae9-4563-9252-fe9b35df61d4",
+    "start": 66,
+    "length": 325,
+    "match": "spark"
+   },
+   {
+    "posting_id": "greenhouse:8240307",
+    "start": 5753,
+    "length": 325,
+    "match": "spark"
+   },
+   {
+    "posting_id": "greenhouse:8055515",
+    "start": 2086,
+    "length": 325,
+    "match": "spark"
+   },
+   {
+    "posting_id": "greenhouse:8120300",
+    "start": 3950,
+    "length": 325,
+    "match": "spark"
+   },
+   {
+    "posting_id": "lever:36722fbd-2705-4beb-83aa-1884068eaa09",
+    "start": 1601,
+    "length": 325,
+    "match": "spark"
+   },
+   {
+    "posting_id": "greenhouse:8263303",
+    "start": 3343,
+    "length": 325,
+    "match": "spark"
+   },
+   {
+    "posting_id": "greenhouse:8337180",
+    "start": 2373,
+    "length": 325,
+    "match": "spark"
+   },
+   {
+    "posting_id": "greenhouse:8694609002",
+    "start": 3040,
+    "length": 325,
+    "match": "spark"
+   },
+   {
+    "posting_id": "ashby:40659fe7-545e-4b08-b6d7-2567b18b9ed3",
+    "start": 2148,
+    "length": 325,
+    "match": "spark"
+   },
+   {
+    "posting_id": "greenhouse:5895430",
+    "start": 3338,
+    "length": 325,
+    "match": "spark"
+   },
+   {
+    "posting_id": "greenhouse:4473110009",
+    "start": 138,
+    "length": 325,
+    "match": "spark"
+   },
+   {
+    "posting_id": "greenhouse:5267225007",
+    "start": 4847,
+    "length": 325,
+    "match": "spark"
+   },
+   {
+    "posting_id": "ashby:4f9a785e-0cd4-4e96-ba9e-d0cccc2e29e5",
+    "start": 3822,
+    "length": 325,
+    "match": "spark"
+   },
+   {
+    "posting_id": "lever:8d7b925f-c1f5-4112-bb74-e4d4d9201ee9",
+    "start": 2285,
+    "length": 327,
+    "match": "pyspark"
+   }
+  ]
+ },
+ "dbt": {
+  "category": "Data Engineering",
+  "pattern": "\\bdbt\\b",
+  "samples": [
+   {
+    "posting_id": "greenhouse:8195874",
+    "start": 1885,
+    "length": 323,
+    "match": "dbt"
+   },
+   {
+    "posting_id": "greenhouse:8868497002",
+    "start": 2182,
+    "length": 323,
+    "match": "dbt"
+   },
+   {
+    "posting_id": "greenhouse:5392521008",
+    "start": 3213,
+    "length": 323,
+    "match": "dbt"
+   },
+   {
+    "posting_id": "greenhouse:5485712008",
+    "start": 5131,
+    "length": 323,
+    "match": "dbt"
+   },
+   {
+    "posting_id": "greenhouse:8060838003",
+    "start": 4872,
+    "length": 323,
+    "match": "dbt"
+   },
+   {
+    "posting_id": "greenhouse:4473110009",
+    "start": 2042,
+    "length": 323,
+    "match": "dbt"
+   },
+   {
+    "posting_id": "greenhouse:8654662002",
+    "start": 2570,
+    "length": 323,
+    "match": "dbt"
+   },
+   {
+    "posting_id": "greenhouse:5496019004",
+    "start": 3061,
+    "length": 323,
+    "match": "dbt"
+   },
+   {
+    "posting_id": "greenhouse:5155827008",
+    "start": 11947,
+    "length": 323,
+    "match": "dbt"
+   },
+   {
+    "posting_id": "greenhouse:4005817009",
+    "start": 2568,
+    "length": 323,
+    "match": "dbt"
+   },
+   {
+    "posting_id": "greenhouse:8273875",
+    "start": 3116,
+    "length": 323,
+    "match": "dbt"
+   },
+   {
+    "posting_id": "ashby:c4d6d3fe-57ec-4d3e-9c94-a80c24c30bd5",
+    "start": 3052,
+    "length": 323,
+    "match": "dbt"
+   },
+   {
+    "posting_id": "ashby:b1ada97f-73f7-492e-89b7-150ebd49ad55",
+    "start": 1481,
+    "length": 323,
+    "match": "dbt"
+   },
+   {
+    "posting_id": "ashby:96f7a3ea-473b-4b81-997b-eac0ca179806",
+    "start": 3044,
+    "length": 323,
+    "match": "dbt"
+   },
+   {
+    "posting_id": "lever:dc0b5a84-05ac-4ff4-941b-01cef16048f2",
+    "start": 2347,
+    "length": 323,
+    "match": "dbt"
+   }
+  ]
+ },
+ "Airflow": {
+  "category": "Data Engineering",
+  "pattern": "\\bairflow\\b",
+  "samples": [
+   {
+    "posting_id": "greenhouse:8139696",
+    "start": 3843,
+    "length": 327,
+    "match": "airflow"
+   },
+   {
+    "posting_id": "greenhouse:8240307",
+    "start": 5744,
+    "length": 327,
+    "match": "airflow"
+   },
+   {
+    "posting_id": "lever:36722fbd-2705-4beb-83aa-1884068eaa09",
+    "start": 1625,
+    "length": 327,
+    "match": "airflow"
+   },
+   {
+    "posting_id": "greenhouse:5392521008",
+    "start": 3196,
+    "length": 327,
+    "match": "airflow"
+   },
+   {
+    "posting_id": "greenhouse:5485712008",
+    "start": 5136,
+    "length": 327,
+    "match": "airflow"
+   },
+   {
+    "posting_id": "greenhouse:8263303",
+    "start": 3334,
+    "length": 327,
+    "match": "airflow"
+   },
+   {
+    "posting_id": "greenhouse:8654662002",
+    "start": 3872,
+    "length": 327,
+    "match": "airflow"
+   },
+   {
+    "posting_id": "lever:67623c6f-2bd1-4149-a880-44563a2326dd",
+    "start": 2122,
+    "length": 327,
+    "match": "airflow"
+   },
+   {
+    "posting_id": "greenhouse:8273875",
+    "start": 3206,
+    "length": 327,
+    "match": "airflow"
+   },
+   {
+    "posting_id": "lever:ed101eda-27e3-4cfa-83c0-0474a483dd3e",
+    "start": 5572,
+    "length": 327,
+    "match": "airflow"
+   },
+   {
+    "posting_id": "ashby:22c64819-67fc-48d0-b206-5b41d370f6a5",
+    "start": 2825,
+    "length": 327,
+    "match": "airflow"
+   },
+   {
+    "posting_id": "ashby:2755d9fa-1fa6-4e71-8e23-ede57689845b",
+    "start": 6957,
+    "length": 327,
+    "match": "airflow"
+   },
+   {
+    "posting_id": "greenhouse:4936364101",
+    "start": 2152,
+    "length": 327,
+    "match": "airflow"
+   },
+   {
+    "posting_id": "ashby:23df8728-7b04-4340-a767-07e8ce3c23dc",
+    "start": 2403,
+    "length": 327,
+    "match": "airflow"
+   },
+   {
+    "posting_id": "greenhouse:8523806002",
+    "start": 4010,
+    "length": 327,
+    "match": "airflow"
+   }
+  ]
+ },
+ "ETL / pipelines": {
+  "category": "Data Engineering",
+  "pattern": "(\\betl\\b|\\belt\\b|data pipeline)",
+  "samples": [
+   {
+    "posting_id": "ashby:c295e1bc-e188-4da9-a9c3-fb7d430087e4",
+    "start": 1362,
+    "length": 333,
+    "match": "data pipeline"
+   },
+   {
+    "posting_id": "greenhouse:5237013007",
+    "start": 2240,
+    "length": 333,
+    "match": "data pipeline"
+   },
+   {
+    "posting_id": "ashby:a1ed36fb-8be9-40a9-8452-5641996130c3",
+    "start": 1098,
+    "length": 333,
+    "match": "data pipeline"
+   },
+   {
+    "posting_id": "greenhouse:6229112004",
+    "start": 873,
+    "length": 333,
+    "match": "data pipeline"
+   },
+   {
+    "posting_id": "greenhouse:8055515",
+    "start": 943,
+    "length": 333,
+    "match": "data pipeline"
+   },
+   {
+    "posting_id": "greenhouse:4850484101",
+    "start": 2310,
+    "length": 333,
+    "match": "data pipeline"
+   },
+   {
+    "posting_id": "lever:36722fbd-2705-4beb-83aa-1884068eaa09",
+    "start": 0,
+    "length": 243,
+    "match": "data pipeline"
+   },
+   {
+    "posting_id": "smartrecruiters:744000156504349",
+    "start": 3222,
+    "length": 323,
+    "match": "etl"
+   },
+   {
+    "posting_id": "greenhouse:8868497002",
+    "start": 2065,
+    "length": 333,
+    "match": "data pipeline"
+   },
+   {
+    "posting_id": "greenhouse:5392521008",
+    "start": 1202,
+    "length": 333,
+    "match": "data pipeline"
+   },
+   {
+    "posting_id": "ashby:79cf8fc0-56fc-48ab-8732-f4d6eb53b0e8",
+    "start": 1560,
+    "length": 333,
+    "match": "data pipeline"
+   },
+   {
+    "posting_id": "lever:bef55e9f-f2d1-467f-83cf-9d1a3af52373",
+    "start": 950,
+    "length": 333,
+    "match": "data pipeline"
+   },
+   {
+    "posting_id": "ashby:da862873-ba4d-49cb-a52c-5f4286ab8c2c",
+    "start": 787,
+    "length": 333,
+    "match": "data pipeline"
+   },
+   {
+    "posting_id": "greenhouse:6250795004",
+    "start": 2093,
+    "length": 333,
+    "match": "data pipeline"
+   },
+   {
+    "posting_id": "greenhouse:6229244004",
+    "start": 873,
+    "length": 333,
+    "match": "data pipeline"
+   }
+  ]
+ },
+ "Kafka": {
+  "category": "Data Engineering",
+  "pattern": "\\bkafka\\b",
+  "samples": [
+   {
+    "posting_id": "greenhouse:8658742002",
+    "start": 4389,
+    "length": 325,
+    "match": "kafka"
+   },
+   {
+    "posting_id": "greenhouse:8014258",
+    "start": 2585,
+    "length": 325,
+    "match": "kafka"
+   },
+   {
+    "posting_id": "greenhouse:8658744002",
+    "start": 4389,
+    "length": 325,
+    "match": "kafka"
+   },
+   {
+    "posting_id": "greenhouse:5485712008",
+    "start": 1662,
+    "length": 325,
+    "match": "kafka"
+   },
+   {
+    "posting_id": "lever:84d9b745-27d3-46f8-ad42-9305c868e932",
+    "start": 2313,
+    "length": 325,
+    "match": "kafka"
+   },
+   {
+    "posting_id": "greenhouse:5155827008",
+    "start": 4145,
+    "length": 325,
+    "match": "kafka"
+   },
+   {
+    "posting_id": "greenhouse:8273875",
+    "start": 3215,
+    "length": 325,
+    "match": "kafka"
+   },
+   {
+    "posting_id": "lever:ed101eda-27e3-4cfa-83c0-0474a483dd3e",
+    "start": 5651,
+    "length": 325,
+    "match": "kafka"
+   },
+   {
+    "posting_id": "greenhouse:7588472",
+    "start": 1797,
+    "length": 325,
+    "match": "kafka"
+   },
+   {
+    "posting_id": "greenhouse:8334429",
+    "start": 3623,
+    "length": 325,
+    "match": "kafka"
+   },
+   {
+    "posting_id": "greenhouse:8368751",
+    "start": 2136,
+    "length": 325,
+    "match": "kafka"
+   },
+   {
+    "posting_id": "greenhouse:4936364101",
+    "start": 2185,
+    "length": 325,
+    "match": "kafka"
+   },
+   {
+    "posting_id": "lever:a7ee4157-0ac9-482b-8dfb-369ffb3acf40",
+    "start": 1921,
+    "length": 325,
+    "match": "kafka"
+   },
+   {
+    "posting_id": "lever:df0baced-8074-4381-b73e-ee029c321739",
+    "start": 1782,
+    "length": 325,
+    "match": "kafka"
+   },
+   {
+    "posting_id": "greenhouse:7530792003",
+    "start": 1792,
+    "length": 325,
+    "match": "kafka"
+   }
+  ]
+ },
+ "Data quality": {
+  "category": "Data Engineering",
+  "pattern": "data quality",
+  "samples": [
+   {
+    "posting_id": "greenhouse:6229112004",
+    "start": 1451,
+    "length": 332,
+    "match": "data quality"
+   },
+   {
+    "posting_id": "greenhouse:8055515",
+    "start": 768,
+    "length": 332,
+    "match": "data quality"
+   },
+   {
+    "posting_id": "greenhouse:5251002007",
+    "start": 2223,
+    "length": 332,
+    "match": "data quality"
+   },
+   {
+    "posting_id": "smartrecruiters:744000156504349",
+    "start": 3438,
+    "length": 332,
+    "match": "data quality"
+   },
+   {
+    "posting_id": "greenhouse:8868497002",
+    "start": 1526,
+    "length": 332,
+    "match": "data quality"
+   },
+   {
+    "posting_id": "ashby:79cf8fc0-56fc-48ab-8732-f4d6eb53b0e8",
+    "start": 1782,
+    "length": 332,
+    "match": "data quality"
+   },
+   {
+    "posting_id": "greenhouse:6250795004",
+    "start": 2010,
+    "length": 332,
+    "match": "data quality"
+   },
+   {
+    "posting_id": "greenhouse:6229244004",
+    "start": 1451,
+    "length": 332,
+    "match": "data quality"
+   },
+   {
+    "posting_id": "greenhouse:5485712008",
+    "start": 2346,
+    "length": 332,
+    "match": "data quality"
+   },
+   {
+    "posting_id": "greenhouse:6229115004",
+    "start": 1451,
+    "length": 332,
+    "match": "data quality"
+   },
+   {
+    "posting_id": "greenhouse:4723678006",
+    "start": 1190,
+    "length": 332,
+    "match": "data quality"
+   },
+   {
+    "posting_id": "lever:873c7161-8ff9-413d-abb4-25a79cb1fa9f",
+    "start": 874,
+    "length": 332,
+    "match": "data quality"
+   },
+   {
+    "posting_id": "lever:d79d77e6-a441-4874-9fa6-e0558857a669",
+    "start": 685,
+    "length": 332,
+    "match": "data quality"
+   },
+   {
+    "posting_id": "lever:ae6e8fdb-3ec4-44ca-b315-66a742a8bb4b",
+    "start": 202,
+    "length": 332,
+    "match": "data quality"
+   },
+   {
+    "posting_id": "lever:ae51d038-ecba-4480-8582-4be4f755cd3d",
+    "start": 3194,
+    "length": 332,
+    "match": "data quality"
+   }
+  ]
+ },
+ "Docker / Kubernetes": {
+  "category": "MLOps",
+  "pattern": "(\\bdocker\\b|kubernetes|\\bk8s\\b)",
+  "samples": [
+   {
+    "posting_id": "greenhouse:8658742002",
+    "start": 4342,
+    "length": 326,
+    "match": "docker"
+   },
+   {
+    "posting_id": "greenhouse:8014258",
+    "start": 1543,
+    "length": 330,
+    "match": "kubernetes"
+   },
+   {
+    "posting_id": "greenhouse:8240307",
+    "start": 5055,
+    "length": 326,
+    "match": "docker"
+   },
+   {
+    "posting_id": "greenhouse:8055515",
+    "start": 2093,
+    "length": 330,
+    "match": "kubernetes"
+   },
+   {
+    "posting_id": "ashby:39d059a8-d925-4f5c-9c8e-9458d2fd3254",
+    "start": 5006,
+    "length": 330,
+    "match": "kubernetes"
+   },
+   {
+    "posting_id": "greenhouse:5392521008",
+    "start": 3218,
+    "length": 326,
+    "match": "docker"
+   },
+   {
+    "posting_id": "greenhouse:8658744002",
+    "start": 4342,
+    "length": 326,
+    "match": "docker"
+   },
+   {
+    "posting_id": "greenhouse:4749787007",
+    "start": 910,
+    "length": 330,
+    "match": "kubernetes"
+   },
+   {
+    "posting_id": "greenhouse:8694609002",
+    "start": 2649,
+    "length": 330,
+    "match": "kubernetes"
+   },
+   {
+    "posting_id": "lever:477c78ff-fdb5-4cde-b2ee-328b88c4f004",
+    "start": 1355,
+    "length": 330,
+    "match": "kubernetes"
+   },
+   {
+    "posting_id": "lever:84d9b745-27d3-46f8-ad42-9305c868e932",
+    "start": 1036,
+    "length": 326,
+    "match": "docker"
+   },
+   {
+    "posting_id": "ashby:40659fe7-545e-4b08-b6d7-2567b18b9ed3",
+    "start": 2155,
+    "length": 330,
+    "match": "kubernetes"
+   },
+   {
+    "posting_id": "lever:713a9b2c-edfd-4468-82c1-e70988b4b85f",
+    "start": 4433,
+    "length": 330,
+    "match": "kubernetes"
+   },
+   {
+    "posting_id": "lever:e255077d-dc1f-4272-8304-f40078117294",
+    "start": 4396,
+    "length": 330,
+    "match": "kubernetes"
+   },
+   {
+    "posting_id": "lever:67623c6f-2bd1-4149-a880-44563a2326dd",
+    "start": 1719,
+    "length": 326,
+    "match": "docker"
+   }
+  ]
+ },
+ "Model deployment": {
+  "category": "MLOps",
+  "pattern": "(mlops|model deployment|deploy(ing)? models|in production)",
+  "samples": [
+   {
+    "posting_id": "greenhouse:8139696",
+    "start": 1740,
+    "length": 333,
+    "match": "in production"
+   },
+   {
+    "posting_id": "greenhouse:4870372101",
+    "start": 2733,
+    "length": 325,
+    "match": "mlops"
+   },
+   {
+    "posting_id": "greenhouse:8240307",
+    "start": 4449,
+    "length": 333,
+    "match": "in production"
+   },
+   {
+    "posting_id": "greenhouse:7595715003",
+    "start": 3319,
+    "length": 333,
+    "match": "in production"
+   },
+   {
+    "posting_id": "greenhouse:6128869004",
+    "start": 2207,
+    "length": 333,
+    "match": "in production"
+   },
+   {
+    "posting_id": "ashby:929b2cb4-a3da-4038-ab3c-62cf6f220adb",
+    "start": 1802,
+    "length": 333,
+    "match": "in production"
+   },
+   {
+    "posting_id": "greenhouse:4870365101",
+    "start": 2733,
+    "length": 325,
+    "match": "mlops"
+   },
+   {
+    "posting_id": "greenhouse:8918459002",
+    "start": 2245,
+    "length": 333,
+    "match": "in production"
+   },
+   {
+    "posting_id": "lever:6f53a5e0-4c3e-4722-8d62-adf0e7e3c355",
+    "start": 1315,
+    "length": 333,
+    "match": "in production"
+   },
+   {
+    "posting_id": "greenhouse:7577227",
+    "start": 1287,
+    "length": 333,
+    "match": "in production"
+   },
+   {
+    "posting_id": "ashby:39d059a8-d925-4f5c-9c8e-9458d2fd3254",
+    "start": 4672,
+    "length": 333,
+    "match": "in production"
+   },
+   {
+    "posting_id": "ashby:79cf8fc0-56fc-48ab-8732-f4d6eb53b0e8",
+    "start": 213,
+    "length": 336,
+    "match": "model deployment"
+   },
+   {
+    "posting_id": "ashby:da862873-ba4d-49cb-a52c-5f4286ab8c2c",
+    "start": 1442,
+    "length": 333,
+    "match": "in production"
+   },
+   {
+    "posting_id": "lever:2d2a92e6-7ebc-4b9a-a19d-8f681147d8da",
+    "start": 1904,
+    "length": 333,
+    "match": "in production"
+   },
+   {
+    "posting_id": "greenhouse:8383665",
+    "start": 4926,
+    "length": 333,
+    "match": "in production"
+   }
+  ]
+ },
+ "Statistics": {
+  "category": "Statistics & Experimentation",
+  "pattern": "statistic",
+  "samples": [
+   {
+    "posting_id": "ashby:c295e1bc-e188-4da9-a9c3-fb7d430087e4",
+    "start": 998,
+    "length": 329,
+    "match": "statistic"
+   },
+   {
+    "posting_id": "greenhouse:8240307",
+    "start": 3077,
+    "length": 329,
+    "match": "statistic"
+   },
+   {
+    "posting_id": "greenhouse:5396611008",
+    "start": 3008,
+    "length": 329,
+    "match": "statistic"
+   },
+   {
+    "posting_id": "greenhouse:4888968101",
+    "start": 0,
+    "length": 169,
+    "match": "statistic"
+   },
+   {
+    "posting_id": "greenhouse:7624691",
+    "start": 2203,
+    "length": 329,
+    "match": "statistic"
+   },
+   {
+    "posting_id": "greenhouse:8193718",
+    "start": 3241,
+    "length": 329,
+    "match": "statistic"
+   },
+   {
+    "posting_id": "greenhouse:8120300",
+    "start": 0,
+    "length": 215,
+    "match": "statistic"
+   },
+   {
+    "posting_id": "greenhouse:8195874",
+    "start": 2638,
+    "length": 329,
+    "match": "statistic"
+   },
+   {
+    "posting_id": "greenhouse:8239406002",
+    "start": 1173,
+    "length": 329,
+    "match": "statistic"
+   },
+   {
+    "posting_id": "greenhouse:4867174101",
+    "start": 890,
+    "length": 329,
+    "match": "statistic"
+   },
+   {
+    "posting_id": "greenhouse:8394417",
+    "start": 2857,
+    "length": 329,
+    "match": "statistic"
+   },
+   {
+    "posting_id": "greenhouse:4733876005",
+    "start": 1369,
+    "length": 329,
+    "match": "statistic"
+   },
+   {
+    "posting_id": "greenhouse:8337180",
+    "start": 2005,
+    "length": 329,
+    "match": "statistic"
+   },
+   {
+    "posting_id": "greenhouse:7975755",
+    "start": 3592,
+    "length": 329,
+    "match": "statistic"
+   },
+   {
+    "posting_id": "greenhouse:8282748",
+    "start": 911,
+    "length": 329,
+    "match": "statistic"
+   }
+  ]
+ },
+ "A/B testing": {
+  "category": "Statistics & Experimentation",
+  "pattern": "(a/b test|ab test|split test)",
+  "samples": [
+   {
+    "posting_id": "greenhouse:8658742002",
+    "start": 3681,
+    "length": 328,
+    "match": "a/b test"
+   },
+   {
+    "posting_id": "lever:be908eda-1ae9-4563-9252-fe9b35df61d4",
+    "start": 4645,
+    "length": 328,
+    "match": "a/b test"
+   },
+   {
+    "posting_id": "greenhouse:8381980",
+    "start": 1481,
+    "length": 328,
+    "match": "a/b test"
+   },
+   {
+    "posting_id": "greenhouse:8658744002",
+    "start": 3681,
+    "length": 328,
+    "match": "a/b test"
+   },
+   {
+    "posting_id": "greenhouse:8394417",
+    "start": 2547,
+    "length": 330,
+    "match": "split test"
+   },
+   {
+    "posting_id": "greenhouse:8337180",
+    "start": 2055,
+    "length": 328,
+    "match": "a/b test"
+   },
+   {
+    "posting_id": "greenhouse:7975755",
+    "start": 4946,
+    "length": 328,
+    "match": "a/b test"
+   },
+   {
+    "posting_id": "greenhouse:8003170003",
+    "start": 3445,
+    "length": 328,
+    "match": "a/b test"
+   },
+   {
+    "posting_id": "greenhouse:8948347002",
+    "start": 1499,
+    "length": 328,
+    "match": "a/b test"
+   },
+   {
+    "posting_id": "greenhouse:5161402008",
+    "start": 2386,
+    "length": 328,
+    "match": "a/b test"
+   },
+   {
+    "posting_id": "ashby:13c66aa4-13d1-4cda-9af6-f8d3348cb72f",
+    "start": 2036,
+    "length": 328,
+    "match": "a/b test"
+   },
+   {
+    "posting_id": "ashby:30675a37-75df-4c2d-8641-3c19a9ade9f7",
+    "start": 1880,
+    "length": 328,
+    "match": "a/b test"
+   },
+   {
+    "posting_id": "ashby:c4d6d3fe-57ec-4d3e-9c94-a80c24c30bd5",
+    "start": 2006,
+    "length": 328,
+    "match": "a/b test"
+   },
+   {
+    "posting_id": "greenhouse:5020332101",
+    "start": 1686,
+    "length": 328,
+    "match": "a/b test"
+   },
+   {
+    "posting_id": "lever:b5f73774-1d5a-4edc-a184-d1734731cd9c",
+    "start": 488,
+    "length": 328,
+    "match": "a/b test"
+   }
+  ]
+ },
+ "Experimentation": {
+  "category": "Statistics & Experimentation",
+  "pattern": "experimentation",
+  "samples": [
+   {
+    "posting_id": "ashby:c1c15bf2-7f3e-4a3e-9f28-d2429c2a1aea",
+    "start": 5683,
+    "length": 335,
+    "match": "experimentation"
+   },
+   {
+    "posting_id": "greenhouse:8240307",
+    "start": 1555,
+    "length": 335,
+    "match": "experimentation"
+   },
+   {
+    "posting_id": "greenhouse:5237013007",
+    "start": 2874,
+    "length": 335,
+    "match": "experimentation"
+   },
+   {
+    "posting_id": "ashby:a1ed36fb-8be9-40a9-8452-5641996130c3",
+    "start": 6704,
+    "length": 335,
+    "match": "experimentation"
+   },
+   {
+    "posting_id": "greenhouse:8868497002",
+    "start": 929,
+    "length": 335,
+    "match": "experimentation"
+   },
+   {
+    "posting_id": "greenhouse:7577227",
+    "start": 3097,
+    "length": 335,
+    "match": "experimentation"
+   },
+   {
+    "posting_id": "greenhouse:8381980",
+    "start": 5394,
+    "length": 335,
+    "match": "experimentation"
+   },
+   {
+    "posting_id": "ashby:79cf8fc0-56fc-48ab-8732-f4d6eb53b0e8",
+    "start": 4429,
+    "length": 335,
+    "match": "experimentation"
+   },
+   {
+    "posting_id": "greenhouse:5445500008",
+    "start": 4836,
+    "length": 335,
+    "match": "experimentation"
+   },
+   {
+    "posting_id": "greenhouse:8394417",
+    "start": 3353,
+    "length": 335,
+    "match": "experimentation"
+   },
+   {
+    "posting_id": "lever:d4812929-4167-4eee-87cb-84021a45768a",
+    "start": 2467,
+    "length": 335,
+    "match": "experimentation"
+   },
+   {
+    "posting_id": "greenhouse:8337180",
+    "start": 1046,
+    "length": 335,
+    "match": "experimentation"
+   },
+   {
+    "posting_id": "greenhouse:5252103007",
+    "start": 1310,
+    "length": 335,
+    "match": "experimentation"
+   },
+   {
+    "posting_id": "greenhouse:7975755",
+    "start": 4826,
+    "length": 335,
+    "match": "experimentation"
+   },
+   {
+    "posting_id": "ashby:6ab34294-e9e3-4057-a809-4980fe5d28e8",
+    "start": 883,
+    "length": 335,
+    "match": "experimentation"
+   }
+  ]
+ },
+ "Causal inference": {
+  "category": "Statistics & Experimentation",
+  "pattern": "causal",
+  "samples": [
+   {
+    "posting_id": "greenhouse:8240307",
+    "start": 3103,
+    "length": 326,
+    "match": "causal"
+   },
+   {
+    "posting_id": "greenhouse:7975755",
+    "start": 4959,
+    "length": 326,
+    "match": "causal"
+   },
+   {
+    "posting_id": "greenhouse:8282748",
+    "start": 944,
+    "length": 326,
+    "match": "causal"
+   },
+   {
+    "posting_id": "ashby:6ab34294-e9e3-4057-a809-4980fe5d28e8",
+    "start": 1363,
+    "length": 326,
+    "match": "causal"
+   },
+   {
+    "posting_id": "greenhouse:5895430",
+    "start": 1140,
+    "length": 326,
+    "match": "causal"
+   },
+   {
+    "posting_id": "ashby:210f4f48-4d5c-41e6-8331-ba33514c9465",
+    "start": 190,
+    "length": 326,
+    "match": "causal"
+   },
+   {
+    "posting_id": "greenhouse:5439919008",
+    "start": 4220,
+    "length": 326,
+    "match": "causal"
+   },
+   {
+    "posting_id": "greenhouse:5161402008",
+    "start": 2298,
+    "length": 326,
+    "match": "causal"
+   },
+   {
+    "posting_id": "greenhouse:8790792002",
+    "start": 2065,
+    "length": 326,
+    "match": "causal"
+   },
+   {
+    "posting_id": "ashby:2013628f-ec56-4244-84f2-cbcd85a1fe42",
+    "start": 3719,
+    "length": 326,
+    "match": "causal"
+   },
+   {
+    "posting_id": "lever:896ff46a-2e99-428f-92ad-68c77cfd5e1b",
+    "start": 1509,
+    "length": 326,
+    "match": "causal"
+   },
+   {
+    "posting_id": "lever:bd612061-bf05-4eed-b049-474bebdfdcd1",
+    "start": 1509,
+    "length": 326,
+    "match": "causal"
+   },
+   {
+    "posting_id": "greenhouse:8386374",
+    "start": 2007,
+    "length": 326,
+    "match": "causal"
+   },
+   {
+    "posting_id": "greenhouse:5020332101",
+    "start": 1699,
+    "length": 326,
+    "match": "causal"
+   },
+   {
+    "posting_id": "ashby:f11af5ac-92c2-46cf-b8be-aa07a792942f",
+    "start": 6076,
+    "length": 326,
+    "match": "causal"
+   }
+  ]
+ },
+ "Forecasting": {
+  "category": "Statistics & Experimentation",
+  "pattern": "(forecast|time.series)",
+  "samples": [
+   {
+    "posting_id": "ashby:0db73dd8-3ade-4da8-9a87-16ded8efe589",
+    "start": 1804,
+    "length": 328,
+    "match": "forecast"
+   },
+   {
+    "posting_id": "smartrecruiters:744000156504349",
+    "start": 2512,
+    "length": 328,
+    "match": "forecast"
+   },
+   {
+    "posting_id": "greenhouse:5485712008",
+    "start": 1159,
+    "length": 331,
+    "match": "time series"
+   },
+   {
+    "posting_id": "greenhouse:4733876005",
+    "start": 1662,
+    "length": 331,
+    "match": "time-series"
+   },
+   {
+    "posting_id": "greenhouse:7975755",
+    "start": 1588,
+    "length": 328,
+    "match": "forecast"
+   },
+   {
+    "posting_id": "greenhouse:8282748",
+    "start": 1092,
+    "length": 328,
+    "match": "forecast"
+   },
+   {
+    "posting_id": "greenhouse:8027938",
+    "start": 971,
+    "length": 328,
+    "match": "forecast"
+   },
+   {
+    "posting_id": "greenhouse:8948347002",
+    "start": 1007,
+    "length": 328,
+    "match": "forecast"
+   },
+   {
+    "posting_id": "greenhouse:8635066002",
+    "start": 2545,
+    "length": 328,
+    "match": "forecast"
+   },
+   {
+    "posting_id": "greenhouse:8064022",
+    "start": 299,
+    "length": 328,
+    "match": "forecast"
+   },
+   {
+    "posting_id": "ashby:4325a9b9-3f1c-4d89-91c6-7b21225b489c",
+    "start": 615,
+    "length": 328,
+    "match": "forecast"
+   },
+   {
+    "posting_id": "greenhouse:5895430",
+    "start": 919,
+    "length": 328,
+    "match": "forecast"
+   },
+   {
+    "posting_id": "greenhouse:7297513002",
+    "start": 1835,
+    "length": 331,
+    "match": "time series"
+   },
+   {
+    "posting_id": "greenhouse:4473110009",
+    "start": 2372,
+    "length": 328,
+    "match": "forecast"
+   },
+   {
+    "posting_id": "greenhouse:4710622006",
+    "start": 2311,
+    "length": 331,
+    "match": "time series"
+   }
+  ]
+ },
+ "Machine learning": {
+  "category": "ML & AI",
+  "pattern": "machine learning",
+  "samples": [
+   {
+    "posting_id": "greenhouse:4248690009",
+    "start": 1985,
+    "length": 336,
+    "match": "machine learning"
+   },
+   {
+    "posting_id": "greenhouse:5456488008",
+    "start": 5506,
+    "length": 336,
+    "match": "machine learning"
+   },
+   {
+    "posting_id": "greenhouse:4307421009",
+    "start": 1985,
+    "length": 336,
+    "match": "machine learning"
+   },
+   {
+    "posting_id": "ashby:eadb780d-e44a-4063-a0ff-5c42fd27b9af",
+    "start": 3826,
+    "length": 336,
+    "match": "machine learning"
+   },
+   {
+    "posting_id": "greenhouse:8139696",
+    "start": 937,
+    "length": 336,
+    "match": "machine learning"
+   },
+   {
+    "posting_id": "greenhouse:4866184101",
+    "start": 2028,
+    "length": 336,
+    "match": "machine learning"
+   },
+   {
+    "posting_id": "greenhouse:4870372101",
+    "start": 0,
+    "length": 181,
+    "match": "machine learning"
+   },
+   {
+    "posting_id": "ashby:c295e1bc-e188-4da9-a9c3-fb7d430087e4",
+    "start": 0,
+    "length": 244,
+    "match": "machine learning"
+   },
+   {
+    "posting_id": "greenhouse:8240307",
+    "start": 1125,
+    "length": 336,
+    "match": "machine learning"
+   },
+   {
+    "posting_id": "greenhouse:4888968101",
+    "start": 1092,
+    "length": 336,
+    "match": "machine learning"
+   },
+   {
+    "posting_id": "greenhouse:5237013007",
+    "start": 4064,
+    "length": 336,
+    "match": "machine learning"
+   },
+   {
+    "posting_id": "greenhouse:7624691",
+    "start": 1617,
+    "length": 336,
+    "match": "machine learning"
+   },
+   {
+    "posting_id": "greenhouse:4870365101",
+    "start": 0,
+    "length": 181,
+    "match": "machine learning"
+   },
+   {
+    "posting_id": "greenhouse:8918459002",
+    "start": 239,
+    "length": 336,
+    "match": "machine learning"
+   },
+   {
+    "posting_id": "lever:7db1b1c8-a51f-4824-9f22-acea18add753",
+    "start": 795,
+    "length": 336,
+    "match": "machine learning"
+   }
+  ]
+ },
+ "Deep learning": {
+  "category": "ML & AI",
+  "pattern": "(deep learning|neural network)",
+  "samples": [
+   {
+    "posting_id": "greenhouse:4870372101",
+    "start": 1121,
+    "length": 333,
+    "match": "deep learning"
+   },
+   {
+    "posting_id": "ashby:c8f78978-a693-4863-bcc0-66af5c3fd0be",
+    "start": 2089,
+    "length": 333,
+    "match": "deep learning"
+   },
+   {
+    "posting_id": "greenhouse:7624691",
+    "start": 1734,
+    "length": 333,
+    "match": "deep learning"
+   },
+   {
+    "posting_id": "greenhouse:4870365101",
+    "start": 1121,
+    "length": 333,
+    "match": "deep learning"
+   },
+   {
+    "posting_id": "ashby:f1a72f5b-6157-47c1-8de9-379a32c7419f",
+    "start": 1942,
+    "length": 333,
+    "match": "deep learning"
+   },
+   {
+    "posting_id": "ashby:79cf8fc0-56fc-48ab-8732-f4d6eb53b0e8",
+    "start": 2633,
+    "length": 333,
+    "match": "deep learning"
+   },
+   {
+    "posting_id": "greenhouse:8027938",
+    "start": 2636,
+    "length": 333,
+    "match": "deep learning"
+   },
+   {
+    "posting_id": "lever:d79d77e6-a441-4874-9fa6-e0558857a669",
+    "start": 4917,
+    "length": 333,
+    "match": "deep learning"
+   },
+   {
+    "posting_id": "greenhouse:7893904003",
+    "start": 2412,
+    "length": 333,
+    "match": "deep learning"
+   },
+   {
+    "posting_id": "greenhouse:7297513002",
+    "start": 392,
+    "length": 333,
+    "match": "deep learning"
+   },
+   {
+    "posting_id": "greenhouse:8951954002",
+    "start": 4265,
+    "length": 333,
+    "match": "deep learning"
+   },
+   {
+    "posting_id": "greenhouse:5267225007",
+    "start": 4668,
+    "length": 334,
+    "match": "neural network"
+   },
+   {
+    "posting_id": "lever:e255077d-dc1f-4272-8304-f40078117294",
+    "start": 3976,
+    "length": 333,
+    "match": "deep learning"
+   },
+   {
+    "posting_id": "greenhouse:8654662002",
+    "start": 2325,
+    "length": 333,
+    "match": "deep learning"
+   },
+   {
+    "posting_id": "greenhouse:5439919008",
+    "start": 4084,
+    "length": 334,
+    "match": "neural network"
+   }
+  ]
+ },
+ "PyTorch": {
+  "category": "ML & AI",
+  "pattern": "pytorch",
+  "samples": [
+   {
+    "posting_id": "greenhouse:8139696",
+    "start": 3778,
+    "length": 327,
+    "match": "pytorch"
+   },
+   {
+    "posting_id": "greenhouse:4870372101",
+    "start": 2581,
+    "length": 327,
+    "match": "pytorch"
+   },
+   {
+    "posting_id": "greenhouse:4404387009",
+    "start": 1047,
+    "length": 327,
+    "match": "pytorch"
+   },
+   {
+    "posting_id": "ashby:c8f78978-a693-4863-bcc0-66af5c3fd0be",
+    "start": 2181,
+    "length": 327,
+    "match": "pytorch"
+   },
+   {
+    "posting_id": "ashby:929b2cb4-a3da-4038-ab3c-62cf6f220adb",
+    "start": 2467,
+    "length": 327,
+    "match": "pytorch"
+   },
+   {
+    "posting_id": "greenhouse:4870365101",
+    "start": 2581,
+    "length": 327,
+    "match": "pytorch"
+   },
+   {
+    "posting_id": "greenhouse:8918459002",
+    "start": 2745,
+    "length": 327,
+    "match": "pytorch"
+   },
+   {
+    "posting_id": "ashby:0db73dd8-3ade-4da8-9a87-16ded8efe589",
+    "start": 43,
+    "length": 327,
+    "match": "pytorch"
+   },
+   {
+    "posting_id": "greenhouse:5392521008",
+    "start": 3123,
+    "length": 327,
+    "match": "pytorch"
+   },
+   {
+    "posting_id": "ashby:79cf8fc0-56fc-48ab-8732-f4d6eb53b0e8",
+    "start": 2704,
+    "length": 327,
+    "match": "pytorch"
+   },
+   {
+    "posting_id": "greenhouse:4867174101",
+    "start": 2738,
+    "length": 327,
+    "match": "pytorch"
+   },
+   {
+    "posting_id": "greenhouse:8027938",
+    "start": 2341,
+    "length": 327,
+    "match": "pytorch"
+   },
+   {
+    "posting_id": "lever:d79d77e6-a441-4874-9fa6-e0558857a669",
+    "start": 3311,
+    "length": 327,
+    "match": "pytorch"
+   },
+   {
+    "posting_id": "ashby:40659fe7-545e-4b08-b6d7-2567b18b9ed3",
+    "start": 2127,
+    "length": 327,
+    "match": "pytorch"
+   },
+   {
+    "posting_id": "greenhouse:7893904003",
+    "start": 3214,
+    "length": 327,
+    "match": "pytorch"
+   }
+  ]
+ },
+ "TensorFlow": {
+  "category": "ML & AI",
+  "pattern": "tensorflow",
+  "samples": [
+   {
+    "posting_id": "greenhouse:8139696",
+    "start": 3787,
+    "length": 330,
+    "match": "tensorflow"
+   },
+   {
+    "posting_id": "greenhouse:4870372101",
+    "start": 2592,
+    "length": 330,
+    "match": "tensorflow"
+   },
+   {
+    "posting_id": "greenhouse:4404387009",
+    "start": 1035,
+    "length": 330,
+    "match": "tensorflow"
+   },
+   {
+    "posting_id": "greenhouse:4870365101",
+    "start": 2592,
+    "length": 330,
+    "match": "tensorflow"
+   },
+   {
+    "posting_id": "greenhouse:5392521008",
+    "start": 3132,
+    "length": 330,
+    "match": "tensorflow"
+   },
+   {
+    "posting_id": "greenhouse:4867174101",
+    "start": 2747,
+    "length": 330,
+    "match": "tensorflow"
+   },
+   {
+    "posting_id": "greenhouse:8027938",
+    "start": 2350,
+    "length": 330,
+    "match": "tensorflow"
+   },
+   {
+    "posting_id": "ashby:40659fe7-545e-4b08-b6d7-2567b18b9ed3",
+    "start": 2136,
+    "length": 330,
+    "match": "tensorflow"
+   },
+   {
+    "posting_id": "greenhouse:7893904003",
+    "start": 3202,
+    "length": 330,
+    "match": "tensorflow"
+   },
+   {
+    "posting_id": "greenhouse:7297513002",
+    "start": 2202,
+    "length": 330,
+    "match": "tensorflow"
+   },
+   {
+    "posting_id": "ashby:4f9a785e-0cd4-4e96-ba9e-d0cccc2e29e5",
+    "start": 3742,
+    "length": 330,
+    "match": "tensorflow"
+   },
+   {
+    "posting_id": "greenhouse:4855010101",
+    "start": 2747,
+    "length": 330,
+    "match": "tensorflow"
+   },
+   {
+    "posting_id": "greenhouse:5439919008",
+    "start": 4378,
+    "length": 330,
+    "match": "tensorflow"
+   },
+   {
+    "posting_id": "lever:8d7b925f-c1f5-4112-bb74-e4d4d9201ee9",
+    "start": 1505,
+    "length": 330,
+    "match": "tensorflow"
+   },
+   {
+    "posting_id": "smartrecruiters:744000160688669",
+    "start": 3511,
+    "length": 330,
+    "match": "tensorflow"
+   }
+  ]
+ },
+ "scikit-learn": {
+  "category": "ML & AI",
+  "pattern": "(scikit|sklearn)",
+  "samples": [
+   {
+    "posting_id": "greenhouse:4870372101",
+    "start": 2662,
+    "length": 326,
+    "match": "scikit"
+   },
+   {
+    "posting_id": "greenhouse:4870365101",
+    "start": 2662,
+    "length": 326,
+    "match": "scikit"
+   },
+   {
+    "posting_id": "greenhouse:4867174101",
+    "start": 2493,
+    "length": 326,
+    "match": "scikit"
+   },
+   {
+    "posting_id": "lever:d79d77e6-a441-4874-9fa6-e0558857a669",
+    "start": 3293,
+    "length": 326,
+    "match": "scikit"
+   },
+   {
+    "posting_id": "greenhouse:5267225007",
+    "start": 4004,
+    "length": 326,
+    "match": "scikit"
+   },
+   {
+    "posting_id": "greenhouse:4855010101",
+    "start": 2493,
+    "length": 326,
+    "match": "scikit"
+   },
+   {
+    "posting_id": "greenhouse:8790792002",
+    "start": 6841,
+    "length": 326,
+    "match": "scikit"
+   },
+   {
+    "posting_id": "greenhouse:8045882003",
+    "start": 1055,
+    "length": 326,
+    "match": "scikit"
+   },
+   {
+    "posting_id": "ashby:e5c0863d-1371-4790-a50f-b467fa544b08",
+    "start": 3235,
+    "length": 326,
+    "match": "scikit"
+   },
+   {
+    "posting_id": "lever:ed101eda-27e3-4cfa-83c0-0474a483dd3e",
+    "start": 5223,
+    "length": 326,
+    "match": "scikit"
+   },
+   {
+    "posting_id": "greenhouse:5551532004",
+    "start": 2315,
+    "length": 326,
+    "match": "scikit"
+   },
+   {
+    "posting_id": "ashby:e10af3f1-9f1f-4d81-937d-1d940aa44b71",
+    "start": 2471,
+    "length": 326,
+    "match": "scikit"
+   },
+   {
+    "posting_id": "greenhouse:4936364101",
+    "start": 1939,
+    "length": 326,
+    "match": "scikit"
+   },
+   {
+    "posting_id": "greenhouse:4464871009",
+    "start": 2270,
+    "length": 326,
+    "match": "scikit"
+   },
+   {
+    "posting_id": "lever:041168b4-86dc-4797-b486-44f2a2caf682",
+    "start": 3278,
+    "length": 326,
+    "match": "scikit"
+   }
+  ]
+ },
+ "NLP": {
+  "category": "ML & AI",
+  "pattern": "(\\bnlp\\b|natural language)",
+  "samples": [
+   {
+    "posting_id": "greenhouse:7624691",
+    "start": 1749,
+    "length": 323,
+    "match": "nlp"
+   },
+   {
+    "posting_id": "ashby:39d059a8-d925-4f5c-9c8e-9458d2fd3254",
+    "start": 5998,
+    "length": 336,
+    "match": "natural language"
+   },
+   {
+    "posting_id": "greenhouse:5392521008",
+    "start": 2458,
+    "length": 323,
+    "match": "nlp"
+   },
+   {
+    "posting_id": "lever:876de2c2-ea50-45f7-81ae-bb1d046fe979",
+    "start": 4323,
+    "length": 323,
+    "match": "nlp"
+   },
+   {
+    "posting_id": "greenhouse:4521584008",
+    "start": 1063,
+    "length": 336,
+    "match": "natural language"
+   },
+   {
+    "posting_id": "ashby:40659fe7-545e-4b08-b6d7-2567b18b9ed3",
+    "start": 4042,
+    "length": 336,
+    "match": "natural language"
+   },
+   {
+    "posting_id": "greenhouse:7893904003",
+    "start": 1770,
+    "length": 323,
+    "match": "nlp"
+   },
+   {
+    "posting_id": "greenhouse:7297513002",
+    "start": 410,
+    "length": 336,
+    "match": "natural language"
+   },
+   {
+    "posting_id": "lever:e255077d-dc1f-4272-8304-f40078117294",
+    "start": 3411,
+    "length": 323,
+    "match": "nlp"
+   },
+   {
+    "posting_id": "greenhouse:4239783009",
+    "start": 1699,
+    "length": 323,
+    "match": "nlp"
+   },
+   {
+    "posting_id": "greenhouse:5439919008",
+    "start": 4049,
+    "length": 323,
+    "match": "nlp"
+   },
+   {
+    "posting_id": "greenhouse:6121551",
+    "start": 2561,
+    "length": 336,
+    "match": "natural language"
+   },
+   {
+    "posting_id": "greenhouse:8931225002",
+    "start": 923,
+    "length": 323,
+    "match": "nlp"
+   },
+   {
+    "posting_id": "greenhouse:8045882003",
+    "start": 3005,
+    "length": 323,
+    "match": "nlp"
+   },
+   {
+    "posting_id": "greenhouse:4757047005",
+    "start": 512,
+    "length": 336,
+    "match": "natural language"
+   }
+  ]
+ },
+ "LLMs / GenAI": {
+  "category": "ML & AI",
+  "pattern": "(\\bllms?\\b|large language model|generative ai|\\bgenai\\b|\\bgpt)",
+  "samples": [
+   {
+    "posting_id": "greenhouse:8658742002",
+    "start": 692,
+    "length": 340,
+    "match": "large language model"
+   },
+   {
+    "posting_id": "greenhouse:4248690009",
+    "start": 260,
+    "length": 333,
+    "match": "generative ai"
+   },
+   {
+    "posting_id": "greenhouse:4307421009",
+    "start": 260,
+    "length": 333,
+    "match": "generative ai"
+   },
+   {
+    "posting_id": "ashby:eadb780d-e44a-4063-a0ff-5c42fd27b9af",
+    "start": 599,
+    "length": 333,
+    "match": "generative ai"
+   },
+   {
+    "posting_id": "greenhouse:8139696",
+    "start": 479,
+    "length": 325,
+    "match": "genai"
+   },
+   {
+    "posting_id": "greenhouse:4870372101",
+    "start": 345,
+    "length": 324,
+    "match": "llms"
+   },
+   {
+    "posting_id": "ashby:c1c15bf2-7f3e-4a3e-9f28-d2429c2a1aea",
+    "start": 809,
+    "length": 323,
+    "match": "llm"
+   },
+   {
+    "posting_id": "ashby:f1857f79-e079-40d8-9a93-05edb771809b",
+    "start": 3397,
+    "length": 323,
+    "match": "llm"
+   },
+   {
+    "posting_id": "greenhouse:8014258",
+    "start": 2174,
+    "length": 324,
+    "match": "llms"
+   },
+   {
+    "posting_id": "lever:be908eda-1ae9-4563-9252-fe9b35df61d4",
+    "start": 1695,
+    "length": 324,
+    "match": "llms"
+   },
+   {
+    "posting_id": "greenhouse:8509534002",
+    "start": 1022,
+    "length": 325,
+    "match": "genai"
+   },
+   {
+    "posting_id": "greenhouse:5357947008",
+    "start": 9101,
+    "length": 323,
+    "match": "gpt"
+   },
+   {
+    "posting_id": "greenhouse:5237013007",
+    "start": 4089,
+    "length": 323,
+    "match": "llm"
+   },
+   {
+    "posting_id": "greenhouse:4870930101",
+    "start": 1425,
+    "length": 340,
+    "match": "large language model"
+   },
+   {
+    "posting_id": "greenhouse:8055515",
+    "start": 297,
+    "length": 333,
+    "match": "generative ai"
+   }
+  ]
+ },
+ "Computer vision": {
+  "category": "ML & AI",
+  "pattern": "computer vision",
+  "samples": [
+   {
+    "posting_id": "greenhouse:5237013007",
+    "start": 4107,
+    "length": 335,
+    "match": "computer vision"
+   },
+   {
+    "posting_id": "ashby:f1a72f5b-6157-47c1-8de9-379a32c7419f",
+    "start": 557,
+    "length": 335,
+    "match": "computer vision"
+   },
+   {
+    "posting_id": "greenhouse:5251002007",
+    "start": 468,
+    "length": 335,
+    "match": "computer vision"
+   },
+   {
+    "posting_id": "ashby:79cf8fc0-56fc-48ab-8732-f4d6eb53b0e8",
+    "start": 2555,
+    "length": 335,
+    "match": "computer vision"
+   },
+   {
+    "posting_id": "ashby:da862873-ba4d-49cb-a52c-5f4286ab8c2c",
+    "start": 218,
+    "length": 335,
+    "match": "computer vision"
+   },
+   {
+    "posting_id": "greenhouse:5252103007",
+    "start": 468,
+    "length": 335,
+    "match": "computer vision"
+   },
+   {
+    "posting_id": "greenhouse:7893904003",
+    "start": 552,
+    "length": 335,
+    "match": "computer vision"
+   },
+   {
+    "posting_id": "greenhouse:8951954002",
+    "start": 1417,
+    "length": 335,
+    "match": "computer vision"
+   },
+   {
+    "posting_id": "greenhouse:5219428007",
+    "start": 468,
+    "length": 335,
+    "match": "computer vision"
+   },
+   {
+    "posting_id": "greenhouse:5281207007",
+    "start": 468,
+    "length": 335,
+    "match": "computer vision"
+   },
+   {
+    "posting_id": "greenhouse:5293883007",
+    "start": 468,
+    "length": 335,
+    "match": "computer vision"
+   },
+   {
+    "posting_id": "greenhouse:5231775007",
+    "start": 468,
+    "length": 335,
+    "match": "computer vision"
+   },
+   {
+    "posting_id": "lever:54cc51f3-5804-4e94-92d0-f5264e78fa43",
+    "start": 0,
+    "length": 261,
+    "match": "computer vision"
+   },
+   {
+    "posting_id": "smartrecruiters:744000160688669",
+    "start": 648,
+    "length": 335,
+    "match": "computer vision"
+   },
+   {
+    "posting_id": "greenhouse:4757047005",
+    "start": 545,
+    "length": 335,
+    "match": "computer vision"
+   }
+  ]
+ },
+ "Optimization": {
+  "category": "ML & AI",
+  "pattern": "(optimization model|linear programming|operations research)",
+  "samples": [
+   {
+    "posting_id": "greenhouse:7975755",
+    "start": 2007,
+    "length": 339,
+    "match": "operations research"
+   },
+   {
+    "posting_id": "greenhouse:8282748",
+    "start": 3608,
+    "length": 339,
+    "match": "operations research"
+   },
+   {
+    "posting_id": "ashby:6ab34294-e9e3-4057-a809-4980fe5d28e8",
+    "start": 655,
+    "length": 339,
+    "match": "operations research"
+   },
+   {
+    "posting_id": "greenhouse:5895430",
+    "start": 3483,
+    "length": 180,
+    "match": "operations research"
+   },
+   {
+    "posting_id": "greenhouse:4564801005",
+    "start": 2464,
+    "length": 339,
+    "match": "operations research"
+   },
+   {
+    "posting_id": "greenhouse:5439919008",
+    "start": 3988,
+    "length": 339,
+    "match": "operations research"
+   },
+   {
+    "posting_id": "greenhouse:4645631005",
+    "start": 2616,
+    "length": 339,
+    "match": "operations research"
+   },
+   {
+    "posting_id": "greenhouse:8938458002",
+    "start": 4056,
+    "length": 339,
+    "match": "operations research"
+   },
+   {
+    "posting_id": "greenhouse:8050796",
+    "start": 2605,
+    "length": 339,
+    "match": "operations research"
+   },
+   {
+    "posting_id": "greenhouse:8068099003",
+    "start": 3335,
+    "length": 339,
+    "match": "operations research"
+   },
+   {
+    "posting_id": "greenhouse:7488758",
+    "start": 3413,
+    "length": 339,
+    "match": "operations research"
+   },
+   {
+    "posting_id": "greenhouse:8303926",
+    "start": 4409,
+    "length": 339,
+    "match": "operations research"
+   },
+   {
+    "posting_id": "greenhouse:4477657009",
+    "start": 1036,
+    "length": 339,
+    "match": "operations research"
+   },
+   {
+    "posting_id": "greenhouse:8315082",
+    "start": 3979,
+    "length": 339,
+    "match": "operations research"
+   },
+   {
+    "posting_id": "greenhouse:5417736008",
+    "start": 5573,
+    "length": 339,
+    "match": "operations research"
+   }
+  ]
+ },
+ "Product analytics": {
+  "category": "Domain",
+  "pattern": "(product analytics|funnel|retention|cohort)",
+  "samples": [
+   {
+    "posting_id": "ashby:f1857f79-e079-40d8-9a93-05edb771809b",
+    "start": 2747,
+    "length": 329,
+    "match": "retention"
+   },
+   {
+    "posting_id": "greenhouse:8299649",
+    "start": 1967,
+    "length": 329,
+    "match": "retention"
+   },
+   {
+    "posting_id": "ashby:a1ed36fb-8be9-40a9-8452-5641996130c3",
+    "start": 4021,
+    "length": 329,
+    "match": "retention"
+   },
+   {
+    "posting_id": "greenhouse:4261859009",
+    "start": 5471,
+    "length": 329,
+    "match": "retention"
+   },
+   {
+    "posting_id": "greenhouse:8337180",
+    "start": 1822,
+    "length": 329,
+    "match": "retention"
+   },
+   {
+    "posting_id": "greenhouse:8282748",
+    "start": 8366,
+    "length": 329,
+    "match": "retention"
+   },
+   {
+    "posting_id": "greenhouse:8948347002",
+    "start": 1339,
+    "length": 329,
+    "match": "retention"
+   },
+   {
+    "posting_id": "greenhouse:8064022",
+    "start": 1135,
+    "length": 326,
+    "match": "cohort"
+   },
+   {
+    "posting_id": "greenhouse:5895430",
+    "start": 2948,
+    "length": 337,
+    "match": "product analytics"
+   },
+   {
+    "posting_id": "ashby:e8636f94-2a50-4224-b3c2-7cae5c927b5b",
+    "start": 2095,
+    "length": 329,
+    "match": "retention"
+   },
+   {
+    "posting_id": "greenhouse:5183044008",
+    "start": 223,
+    "length": 326,
+    "match": "cohort"
+   },
+   {
+    "posting_id": "greenhouse:5161402008",
+    "start": 1088,
+    "length": 329,
+    "match": "retention"
+   },
+   {
+    "posting_id": "greenhouse:8392708",
+    "start": 9018,
+    "length": 329,
+    "match": "retention"
+   },
+   {
+    "posting_id": "ashby:13c66aa4-13d1-4cda-9af6-f8d3348cb72f",
+    "start": 2674,
+    "length": 329,
+    "match": "retention"
+   },
+   {
+    "posting_id": "greenhouse:8154315",
+    "start": 10303,
+    "length": 329,
+    "match": "retention"
+   }
+  ]
+ },
+ "Marketing analytics": {
+  "category": "Domain",
+  "pattern": "(marketing analytics|attribution|\\bcampaign)",
+  "samples": [
+   {
+    "posting_id": "greenhouse:4870372101",
+    "start": 4056,
+    "length": 328,
+    "match": "campaign"
+   },
+   {
+    "posting_id": "greenhouse:5396611008",
+    "start": 758,
+    "length": 328,
+    "match": "campaign"
+   },
+   {
+    "posting_id": "greenhouse:4888968101",
+    "start": 2912,
+    "length": 328,
+    "match": "campaign"
+   },
+   {
+    "posting_id": "greenhouse:4870365101",
+    "start": 4056,
+    "length": 328,
+    "match": "campaign"
+   },
+   {
+    "posting_id": "greenhouse:8064022",
+    "start": 1156,
+    "length": 328,
+    "match": "campaign"
+   },
+   {
+    "posting_id": "greenhouse:5478918008",
+    "start": 1596,
+    "length": 328,
+    "match": "campaign"
+   },
+   {
+    "posting_id": "greenhouse:4867656101",
+    "start": 1640,
+    "length": 328,
+    "match": "campaign"
+   },
+   {
+    "posting_id": "greenhouse:5993678004",
+    "start": 986,
+    "length": 328,
+    "match": "campaign"
+   },
+   {
+    "posting_id": "greenhouse:8398630",
+    "start": 418,
+    "length": 328,
+    "match": "campaign"
+   },
+   {
+    "posting_id": "greenhouse:5496019004",
+    "start": 828,
+    "length": 339,
+    "match": "marketing analytics"
+   },
+   {
+    "posting_id": "greenhouse:8392708",
+    "start": 1291,
+    "length": 328,
+    "match": "campaign"
+   },
+   {
+    "posting_id": "lever:7ff34648-7c96-49ca-abd6-2226c7e22afa",
+    "start": 5642,
+    "length": 328,
+    "match": "campaign"
+   },
+   {
+    "posting_id": "greenhouse:7957771",
+    "start": 4666,
+    "length": 328,
+    "match": "campaign"
+   },
+   {
+    "posting_id": "greenhouse:6129669",
+    "start": 536,
+    "length": 339,
+    "match": "marketing analytics"
+   },
+   {
+    "posting_id": "greenhouse:4888901101",
+    "start": 3118,
+    "length": 328,
+    "match": "campaign"
+   }
+  ]
+ },
+ "Pricing": {
+  "category": "Domain",
+  "pattern": "\\bpricing\\b",
+  "samples": [
+   {
+    "posting_id": "greenhouse:5357947008",
+    "start": 4592,
+    "length": 327,
+    "match": "pricing"
+   },
+   {
+    "posting_id": "greenhouse:8299649",
+    "start": 5007,
+    "length": 327,
+    "match": "pricing"
+   },
+   {
+    "posting_id": "greenhouse:8274799",
+    "start": 3505,
+    "length": 327,
+    "match": "pricing"
+   },
+   {
+    "posting_id": "ashby:0db73dd8-3ade-4da8-9a87-16ded8efe589",
+    "start": 979,
+    "length": 327,
+    "match": "pricing"
+   },
+   {
+    "posting_id": "greenhouse:8381980",
+    "start": 3192,
+    "length": 327,
+    "match": "pricing"
+   },
+   {
+    "posting_id": "ashby:16b67976-02a3-4179-9eca-afc86c551b8a",
+    "start": 1655,
+    "length": 327,
+    "match": "pricing"
+   },
+   {
+    "posting_id": "greenhouse:8931696002",
+    "start": 678,
+    "length": 327,
+    "match": "pricing"
+   },
+   {
+    "posting_id": "lever:4ee8d95e-67db-4c68-88cc-378d35982fab",
+    "start": 1587,
+    "length": 327,
+    "match": "pricing"
+   },
+   {
+    "posting_id": "greenhouse:4710622006",
+    "start": 2427,
+    "length": 327,
+    "match": "pricing"
+   },
+   {
+    "posting_id": "greenhouse:4564801005",
+    "start": 3031,
+    "length": 327,
+    "match": "pricing"
+   },
+   {
+    "posting_id": "greenhouse:5231775007",
+    "start": 593,
+    "length": 327,
+    "match": "pricing"
+   },
+   {
+    "posting_id": "greenhouse:5460823",
+    "start": 2375,
+    "length": 327,
+    "match": "pricing"
+   },
+   {
+    "posting_id": "greenhouse:8045882003",
+    "start": 1983,
+    "length": 327,
+    "match": "pricing"
+   },
+   {
+    "posting_id": "greenhouse:4986772101",
+    "start": 1711,
+    "length": 327,
+    "match": "pricing"
+   },
+   {
+    "posting_id": "ashby:bf20fc00-74da-413f-9eda-35f4350cd285",
+    "start": 508,
+    "length": 327,
+    "match": "pricing"
+   }
+  ]
+ },
+ "Supply chain": {
+  "category": "Domain",
+  "pattern": "(supply chain|logistics|inventory)",
+  "samples": [
+   {
+    "posting_id": "greenhouse:8240307",
+    "start": 6178,
+    "length": 329,
+    "match": "logistics"
+   },
+   {
+    "posting_id": "greenhouse:5357947008",
+    "start": 5693,
+    "length": 329,
+    "match": "logistics"
+   },
+   {
+    "posting_id": "lever:aed301dd-8e74-45ad-993e-56b1f740402a",
+    "start": 524,
+    "length": 332,
+    "match": "supply chain"
+   },
+   {
+    "posting_id": "greenhouse:5251002007",
+    "start": 1803,
+    "length": 329,
+    "match": "inventory"
+   },
+   {
+    "posting_id": "ashby:d93c9fa0-d727-4100-bd49-766f0b2e4929",
+    "start": 0,
+    "length": 231,
+    "match": "supply chain"
+   },
+   {
+    "posting_id": "ashby:39d059a8-d925-4f5c-9c8e-9458d2fd3254",
+    "start": 10854,
+    "length": 329,
+    "match": "logistics"
+   },
+   {
+    "posting_id": "smartrecruiters:3743990016356816",
+    "start": 2372,
+    "length": 332,
+    "match": "supply chain"
+   },
+   {
+    "posting_id": "greenhouse:6221046004",
+    "start": 0,
+    "length": 215,
+    "match": "supply chain"
+   },
+   {
+    "posting_id": "greenhouse:5416913",
+    "start": 474,
+    "length": 329,
+    "match": "logistics"
+   },
+   {
+    "posting_id": "greenhouse:4749309101",
+    "start": 31,
+    "length": 332,
+    "match": "supply chain"
+   },
+   {
+    "posting_id": "greenhouse:7975755",
+    "start": 1266,
+    "length": 332,
+    "match": "supply chain"
+   },
+   {
+    "posting_id": "smartrecruiters:744000161883809",
+    "start": 1735,
+    "length": 329,
+    "match": "inventory"
+   },
+   {
+    "posting_id": "ashby:6ab34294-e9e3-4057-a809-4980fe5d28e8",
+    "start": 0,
+    "length": 267,
+    "match": "logistics"
+   },
+   {
+    "posting_id": "lever:ae6e8fdb-3ec4-44ca-b315-66a742a8bb4b",
+    "start": 2535,
+    "length": 332,
+    "match": "supply chain"
+   },
+   {
+    "posting_id": "smartrecruiters:744000162094499",
+    "start": 1436,
+    "length": 332,
+    "match": "supply chain"
+   }
+  ]
+ },
+ "Finance": {
+  "category": "Domain",
+  "pattern": "(financial model|fp&a|\\bfinance\\b)",
+  "samples": [
+   {
+    "posting_id": "greenhouse:7799326003",
+    "start": 1250,
+    "length": 327,
+    "match": "finance"
+   },
+   {
+    "posting_id": "ashby:c295e1bc-e188-4da9-a9c3-fb7d430087e4",
+    "start": 0,
+    "length": 289,
+    "match": "finance"
+   },
+   {
+    "posting_id": "greenhouse:5357947008",
+    "start": 216,
+    "length": 327,
+    "match": "finance"
+   },
+   {
+    "posting_id": "greenhouse:8299649",
+    "start": 2896,
+    "length": 327,
+    "match": "finance"
+   },
+   {
+    "posting_id": "greenhouse:8193718",
+    "start": 3413,
+    "length": 327,
+    "match": "finance"
+   },
+   {
+    "posting_id": "greenhouse:8120300",
+    "start": 1011,
+    "length": 327,
+    "match": "finance"
+   },
+   {
+    "posting_id": "greenhouse:5251002007",
+    "start": 1836,
+    "length": 327,
+    "match": "finance"
+   },
+   {
+    "posting_id": "smartrecruiters:744000156504349",
+    "start": 1486,
+    "length": 327,
+    "match": "finance"
+   },
+   {
+    "posting_id": "ashby:39d059a8-d925-4f5c-9c8e-9458d2fd3254",
+    "start": 9958,
+    "length": 327,
+    "match": "finance"
+   },
+   {
+    "posting_id": "ashby:16b67976-02a3-4179-9eca-afc86c551b8a",
+    "start": 1276,
+    "length": 327,
+    "match": "finance"
+   },
+   {
+    "posting_id": "greenhouse:5251959008",
+    "start": 360,
+    "length": 327,
+    "match": "finance"
+   },
+   {
+    "posting_id": "greenhouse:8881549002",
+    "start": 422,
+    "length": 327,
+    "match": "finance"
+   },
+   {
+    "posting_id": "greenhouse:4645628101",
+    "start": 1151,
+    "length": 327,
+    "match": "finance"
+   },
+   {
+    "posting_id": "greenhouse:4668859006",
+    "start": 3346,
+    "length": 327,
+    "match": "finance"
+   },
+   {
+    "posting_id": "greenhouse:8743688002",
+    "start": 2503,
+    "length": 327,
+    "match": "finance"
+   }
+  ]
+ },
+ "Salesforce": {
+  "category": "Domain",
+  "pattern": "salesforce",
+  "samples": [
+   {
+    "posting_id": "ashby:5d9ee695-f9d6-4d09-b847-9532511f00d4",
+    "start": 2036,
+    "length": 330,
+    "match": "salesforce"
+   },
+   {
+    "posting_id": "greenhouse:5251002007",
+    "start": 1737,
+    "length": 330,
+    "match": "salesforce"
+   },
+   {
+    "posting_id": "ashby:16b67976-02a3-4179-9eca-afc86c551b8a",
+    "start": 1755,
+    "length": 330,
+    "match": "salesforce"
+   },
+   {
+    "posting_id": "greenhouse:4749787007",
+    "start": 5608,
+    "length": 330,
+    "match": "salesforce"
+   },
+   {
+    "posting_id": "greenhouse:8201407003",
+    "start": 3295,
+    "length": 330,
+    "match": "salesforce"
+   },
+   {
+    "posting_id": "greenhouse:5993678004",
+    "start": 1119,
+    "length": 330,
+    "match": "salesforce"
+   },
+   {
+    "posting_id": "greenhouse:6850709",
+    "start": 0,
+    "length": 329,
+    "match": "salesforce"
+   },
+   {
+    "posting_id": "greenhouse:7667890",
+    "start": 222,
+    "length": 330,
+    "match": "salesforce"
+   },
+   {
+    "posting_id": "greenhouse:8403398",
+    "start": 0,
+    "length": 188,
+    "match": "salesforce"
+   },
+   {
+    "posting_id": "greenhouse:5231775007",
+    "start": 5878,
+    "length": 330,
+    "match": "salesforce"
+   },
+   {
+    "posting_id": "ashby:e4eaae85-0199-430e-b9f4-ceb1a05a0bd4",
+    "start": 4268,
+    "length": 330,
+    "match": "salesforce"
+   },
+   {
+    "posting_id": "lever:103248b7-92c4-40ad-a4fb-3ea82b1cf95d",
+    "start": 267,
+    "length": 330,
+    "match": "salesforce"
+   },
+   {
+    "posting_id": "greenhouse:6212488004",
+    "start": 1123,
+    "length": 330,
+    "match": "salesforce"
+   },
+   {
+    "posting_id": "greenhouse:8267315",
+    "start": 5540,
+    "length": 330,
+    "match": "salesforce"
+   },
+   {
+    "posting_id": "greenhouse:5020332101",
+    "start": 482,
+    "length": 330,
+    "match": "salesforce"
+   }
+  ]
+ },
+ "Git": {
+  "category": "Tools",
+  "pattern": "(\\bgit\\b|github|gitlab)",
+  "samples": [
+   {
+    "posting_id": "ashby:eadb780d-e44a-4063-a0ff-5c42fd27b9af",
+    "start": 487,
+    "length": 326,
+    "match": "github"
+   },
+   {
+    "posting_id": "ashby:929b2cb4-a3da-4038-ab3c-62cf6f220adb",
+    "start": 2603,
+    "length": 326,
+    "match": "github"
+   },
+   {
+    "posting_id": "lever:bef55e9f-f2d1-467f-83cf-9d1a3af52373",
+    "start": 2717,
+    "length": 323,
+    "match": "git"
+   },
+   {
+    "posting_id": "greenhouse:4749787007",
+    "start": 4415,
+    "length": 326,
+    "match": "github"
+   },
+   {
+    "posting_id": "greenhouse:4629100101",
+    "start": 618,
+    "length": 323,
+    "match": "git"
+   },
+   {
+    "posting_id": "greenhouse:4525519005",
+    "start": 1678,
+    "length": 326,
+    "match": "github"
+   },
+   {
+    "posting_id": "ashby:98f5bce9-bb32-4c58-ab2e-a48de02cce30",
+    "start": 785,
+    "length": 326,
+    "match": "github"
+   },
+   {
+    "posting_id": "greenhouse:8398630",
+    "start": 2739,
+    "length": 326,
+    "match": "github"
+   },
+   {
+    "posting_id": "smartrecruiters:3743990016724166",
+    "start": 788,
+    "length": 323,
+    "match": "git"
+   },
+   {
+    "posting_id": "greenhouse:4239783009",
+    "start": 3159,
+    "length": 323,
+    "match": "git"
+   },
+   {
+    "posting_id": "greenhouse:5155827008",
+    "start": 3423,
+    "length": 326,
+    "match": "github"
+   },
+   {
+    "posting_id": "greenhouse:8931225002",
+    "start": 1123,
+    "length": 323,
+    "match": "git"
+   },
+   {
+    "posting_id": "greenhouse:6189378004",
+    "start": 3858,
+    "length": 326,
+    "match": "github"
+   },
+   {
+    "posting_id": "lever:e185a78d-22b3-41b5-a873-afd99ec14235",
+    "start": 2171,
+    "length": 323,
+    "match": "git"
+   },
+   {
+    "posting_id": "greenhouse:5138856007",
+    "start": 3198,
+    "length": 323,
+    "match": "git"
+   }
+  ]
+ },
+ "Stakeholders": {
+  "category": "Soft skills",
+  "pattern": "stakeholder",
+  "samples": [
+   {
+    "posting_id": "lever:e54ea55b-c580-47b9-a8fc-c0af6b5ff93a",
+    "start": 3695,
+    "length": 331,
+    "match": "stakeholder"
+   },
+   {
+    "posting_id": "ashby:5d9ee695-f9d6-4d09-b847-9532511f00d4",
+    "start": 1405,
+    "length": 331,
+    "match": "stakeholder"
+   },
+   {
+    "posting_id": "lever:be908eda-1ae9-4563-9252-fe9b35df61d4",
+    "start": 1417,
+    "length": 331,
+    "match": "stakeholder"
+   },
+   {
+    "posting_id": "greenhouse:8240307",
+    "start": 2746,
+    "length": 331,
+    "match": "stakeholder"
+   },
+   {
+    "posting_id": "greenhouse:5396611008",
+    "start": 1671,
+    "length": 331,
+    "match": "stakeholder"
+   },
+   {
+    "posting_id": "greenhouse:8299649",
+    "start": 3674,
+    "length": 331,
+    "match": "stakeholder"
+   },
+   {
+    "posting_id": "lever:56f66a9d-8766-40bd-91bc-3be14ba8cd72",
+    "start": 1230,
+    "length": 331,
+    "match": "stakeholder"
+   },
+   {
+    "posting_id": "greenhouse:5237013007",
+    "start": 825,
+    "length": 331,
+    "match": "stakeholder"
+   },
+   {
+    "posting_id": "greenhouse:8193718",
+    "start": 560,
+    "length": 331,
+    "match": "stakeholder"
+   },
+   {
+    "posting_id": "greenhouse:8195874",
+    "start": 2292,
+    "length": 331,
+    "match": "stakeholder"
+   },
+   {
+    "posting_id": "lever:1c6deb27-c035-4540-bcf3-09a796443536",
+    "start": 151,
+    "length": 331,
+    "match": "stakeholder"
+   },
+   {
+    "posting_id": "lever:aed301dd-8e74-45ad-993e-56b1f740402a",
+    "start": 431,
+    "length": 331,
+    "match": "stakeholder"
+   },
+   {
+    "posting_id": "greenhouse:5251002007",
+    "start": 4828,
+    "length": 331,
+    "match": "stakeholder"
+   },
+   {
+    "posting_id": "lever:6f53a5e0-4c3e-4722-8d62-adf0e7e3c355",
+    "start": 170,
+    "length": 331,
+    "match": "stakeholder"
+   },
+   {
+    "posting_id": "smartrecruiters:744000156504349",
+    "start": 1761,
+    "length": 331,
+    "match": "stakeholder"
+   }
+  ]
+ }
+}

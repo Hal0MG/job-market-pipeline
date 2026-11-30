@@ -1,0 +1,19 @@
+.venv/
+data/
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+logs/
+__pycache__/
+*.duckdb*
+dbt/.user.yml
+exports/
+*.pbix
+.dagster/
+
+# Power BI project (PBIP): local-only files
+powerbi/**/.pbi/localSettings.json
+powerbi/**/.pbi/cache.abf
+
+# Skill audit: description text rebuilt locally from the raw snapshot
+audit/local/

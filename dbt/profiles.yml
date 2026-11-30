@@ -1,0 +1,16 @@
+# dbt reads this file because it sits in the project folder.
+job_market:
+  target: dev
+  outputs:
+    dev:                       # local, free: a DuckDB file
+      type: duckdb
+      path: "../data/warehouse.duckdb"
+      threads: 4
+    bigquery:                  # dbt build --target bigquery (see docs/BIGQUERY.md)
+      type: bigquery
+      method: oauth            # uses `gcloud auth application-default login`
+      project: "{{ env_var('GCP_PROJECT', 'set-GCP_PROJECT') }}"
+      dataset: job_market      # default dataset; models land in staging, intermediate, marts, seeds
+      location: US
+      threads: 4
+      job_execution_timeout_seconds: 600

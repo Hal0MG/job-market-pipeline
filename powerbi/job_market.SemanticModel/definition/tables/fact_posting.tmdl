@@ -1,0 +1,154 @@
+table fact_posting
+	lineageTag: 53f4bcc5-928f-57d2-98c4-c7d63d041b96
+
+	column posting_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b270e83f-e579-5a9c-aa90-93f6f8425b1d
+		summarizeBy: none
+		sourceColumn: posting_key
+
+		annotation SummarizationSetBy = User
+
+	column posting_id
+		dataType: string
+		lineageTag: d44b7a89-087b-5477-8f7f-885ab55db268
+		summarizeBy: none
+		sourceColumn: posting_id
+
+		annotation SummarizationSetBy = User
+
+	column company_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 59674910-079c-560a-98de-6d7452620c53
+		summarizeBy: none
+		sourceColumn: company_key
+
+		annotation SummarizationSetBy = User
+
+	column title
+		dataType: string
+		lineageTag: 89dfa621-3c2c-5637-ba63-8c0811f1489a
+		summarizeBy: none
+		sourceColumn: title
+
+		annotation SummarizationSetBy = User
+
+	column role_family
+		dataType: string
+		lineageTag: e71f3b38-c40c-5a43-b281-8a5cae316d6b
+		summarizeBy: none
+		sourceColumn: role_family
+
+		annotation SummarizationSetBy = User
+
+	column seniority
+		dataType: string
+		lineageTag: 6b32d7b7-f428-5b7d-98d0-06b5d1e32d77
+		summarizeBy: none
+		sourceColumn: seniority
+		sortByColumn: seniority_order
+
+		annotation SummarizationSetBy = User
+
+	column seniority_order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 602d8577-492a-52c6-a694-b966965c6e38
+		summarizeBy: none
+		sourceColumn: seniority_order
+
+		annotation SummarizationSetBy = User
+
+	column is_remote
+		dataType: int64
+		formatString: 0
+		lineageTag: c0cab4bf-3615-56ef-b6d6-312669899dc0
+		summarizeBy: none
+		sourceColumn: is_remote
+
+		annotation SummarizationSetBy = User
+
+	column is_closed
+		dataType: int64
+		formatString: 0
+		lineageTag: 849028dc-fef4-5426-a961-e6fcfd24a750
+		summarizeBy: none
+		sourceColumn: is_closed
+
+		annotation SummarizationSetBy = User
+
+	column has_description
+		dataType: int64
+		formatString: 0
+		lineageTag: 88910654-26e0-5c04-9a7a-84b71fa60350
+		summarizeBy: none
+		sourceColumn: has_description
+
+		annotation SummarizationSetBy = User
+
+	column posted_on
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: c964c227-eb2a-5553-8f29-96aa7699c1b4
+		summarizeBy: none
+		sourceColumn: posted_on
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column first_seen_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 9d8c3a12-2fa9-5de7-9eca-2eca6e393968
+		summarizeBy: none
+		sourceColumn: first_seen_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column last_seen_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 49ffcab7-fed9-5662-bd68-a8cd29051653
+		summarizeBy: none
+		sourceColumn: last_seen_date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column days_open
+		dataType: int64
+		formatString: 0
+		lineageTag: bb63708d-afb2-599f-9f5d-5d8bf269e930
+		summarizeBy: none
+		sourceColumn: days_open
+
+		annotation SummarizationSetBy = User
+
+	column 'Work Mode' = IF ( fact_posting[is_remote] = 1, "Remote", "Not remote" )
+		dataType: string
+		lineageTag: 4f9998f2-24ce-5c65-866c-3c43f5f1a798
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_posting = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportFolder & "fact_posting.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"posting_key", Int64.Type}, {"posting_id", type text}, {"company_key", Int64.Type}, {"title", type text}, {"role_family", type text}, {"seniority", type text}, {"seniority_order", Int64.Type}, {"is_remote", Int64.Type}, {"is_closed", Int64.Type}, {"has_description", Int64.Type}, {"posted_on", type date}, {"first_seen_date", type date}, {"last_seen_date", type date}, {"days_open", Int64.Type}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

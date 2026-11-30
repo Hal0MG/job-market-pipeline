@@ -1,0 +1,26 @@
+relationship 6c46fd6e-aa7e-565a-8316-2bf535325eff
+	fromColumn: fact_posting.company_key
+	toColumn: dim_company.company_key
+
+relationship fedcc537-f37a-5ac7-bfa0-d8879b65b69f
+	fromColumn: bridge_posting_skill.posting_key
+	toColumn: fact_posting.posting_key
+
+relationship 6b6f7f0c-fb47-5439-a7cd-2c4b047ca6fc
+	fromColumn: bridge_posting_skill.skill_key
+	toColumn: dim_skill.skill_key
+
+relationship 9826db40-5c64-56e3-b092-e072c018c436
+	fromColumn: fact_posting.posted_on
+	toColumn: dim_date.date
+
+relationship 652b65e4-e286-5bbd-ac84-86e3cc37d5c1
+	isActive: false
+	fromColumn: fact_posting.first_seen_date
+	toColumn: dim_date.date
+
+relationship fec8ace2-050a-5f31-8798-ba1b83da986b
+	isActive: false
+	fromColumn: fact_posting.last_seen_date
+	toColumn: dim_date.date
+

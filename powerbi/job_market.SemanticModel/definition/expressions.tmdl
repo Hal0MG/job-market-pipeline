@@ -1,0 +1,5 @@
+expression ExportFolder = "C:\path\to\job-market-pipeline\exports\bi\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 266623a0-b7d5-5647-b98b-774200ab880e
+
+	annotation PBI_ResultType = Text
+

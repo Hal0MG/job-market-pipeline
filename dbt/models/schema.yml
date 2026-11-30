@@ -1,0 +1,157 @@
+version: 2
+
+seeds:
+  - name: skills
+    description: The skill dictionary. Each pattern is a regular expression matched against the lowercased description.
+    columns:
+      - name: skill
+        data_tests: [unique, not_null]
+      - name: pattern
+        data_tests: [not_null]
+
+models:
+  - name: stg_postings
+    description: One row per posting per snapshot day.
+    columns:
+      - name: posting_id
+        data_tests: [not_null]
+      - name: snapshot_date
+        data_tests: [not_null]
+
+  - name: stg_descriptions
+    columns:
+      - name: posting_id
+        data_tests: [unique, not_null]
+
+  - name: int_postings
+    description: Each posting as of its latest snapshot, with role family and seniority.
+    columns:
+      - name: posting_id
+        data_tests: [unique, not_null]
+      - name: role_family
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['ML / AI', 'Data engineering', 'Data science', 'Analytics', 'Other data', 'Non-data']
+      - name: seniority
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Intern', 'Entry level', 'Mid / unspecified', 'Senior']
+
+  - name: int_posting_skills
+    description: One row per data-role posting and skill it mentions.
+    data_tests:
+      - dbt_utils_free_unique_combination:
+          arguments:
+            columns: [posting_id, skill]
+    columns:
+      - name: posting_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('int_postings')
+                field: posting_id
+      - name: skill
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('skills')
+                field: skill
+
+  - name: mart_skill_demand
+    description: Share of described data-role postings asking for each skill, by role family and seniority.
+    columns:
+      - name: share_of_postings
+        data_tests: [not_null]
+
+  - name: mart_company_demand
+    columns:
+      - name: company
+        data_tests: [unique]
+
+  - name: mart_posting_lifetime
+    description: Days closed postings stayed up. Tracking began 2026-11-18.
+
+  - name: mart_daily_open_postings
+    description: Open data-role postings per snapshot day.
+
+  - name: mart_weekly_skill_share
+    description: >
+      Weekly skill share. For each ISO week (week_start is the Monday), role family, seniority and skill: the share of
+      described data-role postings open that week that mention the skill. A posting is open in a week if its span from
+      first seen to last seen (UTC dates) overlaps the week, or a snapshot that week shows a status other than 'gone'.
+      The span rule keeps postings that closed in a week before that week's first snapshot. Only weeks with a snapshot
+      get rows. Every skill in the seed has a row in every group and week, so zero
+      shares are explicit. Like mart_skill_demand there is no 'all roles' rollup: sum postings_with_skill and postings
+      across groups to get one. Snapshots start 2026-11-22 (a Sunday), so the first week has one snapshot. The
+      collector also added companies during tracking, so a change between weeks can come from a different mix of
+      companies, not only from postings asking for different skills.
+    data_tests:
+      - dbt_utils_free_unique_combination:
+          arguments:
+            columns: [week_start, role_family, seniority, skill]
+    columns:
+      - name: week_start
+        data_tests: [not_null]
+      - name: skill
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('skills')
+                field: skill
+      - name: postings
+        description: Open, described data-role postings in the week and group (the denominator).
+        data_tests: [not_null]
+      - name: share_of_postings
+        data_tests: [not_null]
+
+  - name: mart_posting_survival
+    description: >
+      Kaplan-Meier survival of data-role postings by role family, plus 'All data roles'. One row per group and day t
+      with a closure or a censoring. The clock starts on the day the collector first saw the posting (first_seen_at),
+      not the posted date. A closed posting is an event on its last_seen_at day; an open posting is right-censored on
+      its own last_seen_at day, the last time it was confirmed open. Censoring at last_seen_at instead of the latest
+      snapshot date matters here: the snapshots of 2026-11-26 to 2026-11-29 are copies of one collector run (last
+      seen 2026-11-27 UTC), and some postings stopped being rescanned earlier, so the snapshot date would credit them
+      with days nobody checked. Left truncation: tracking began 2026-11-18, and every posting that was already up
+      then gets first_seen_at = 2026-11-18, so for those postings t is remaining time from that day, not age. Postings
+      first seen later are closer to new, but some of them are older postings at companies added to tracking later.
+      Read S(t) as "chance a posting the collector is tracking is still up t days after it was first seen".
+      The posted date (posted_on) was considered as the clock and not used: some postings lack it, boards define it
+      differently (median age at closing is 62 days on Greenhouse and 27 on SmartRecruiters), reposts reset it,
+      and with about ten days of follow-up a delayed-entry estimate on posting age would rest on very small risk sets
+      at most ages. mart_posting_lifetime keeps the posted-date view for closed postings. Event days are the last day
+      seen open, so a posting that closed between two collector runs is dated at the earlier run; durations run
+      short by up to the gap between runs (one to three days so far). Days are UTC calendar dates on both DuckDB and
+      BigQuery (the utc_date macro), so the result does not depend on the machine's time zone.
+    data_tests:
+      - dbt_utils_free_unique_combination:
+          arguments:
+            columns: [role_family, t_days]
+    columns:
+      - name: role_family
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['ML / AI', 'Data engineering', 'Data science', 'Analytics', 'Other data', 'All data roles']
+      - name: t_days
+        description: Days since first seen.
+        data_tests: [not_null]
+      - name: at_risk
+        data_tests: [not_null]
+      - name: survival
+        description: Product-limit estimate S(t), the share of postings estimated still open after day t.
+        data_tests: [not_null]
+
+  - name: mart_posting_survival_summary
+    description: >
+      One row per role family from mart_posting_survival. median_survival_days is the first day S(t) <= 0.5 and is
+      null when S(t) never gets that low during follow-up. survival_at_7_days is S(7), null with less than 7 days of
+      follow-up. With tracking only since 2026-11-18, read these as early numbers.
+    columns:
+      - name: role_family
+        data_tests: [unique, not_null]

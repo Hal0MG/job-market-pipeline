@@ -1,0 +1,146 @@
+table _Measures
+	lineageTag: fb00cc53-4865-578a-8b0a-c277fec3732f
+
+	measure Postings = DISTINCTCOUNT ( fact_posting[posting_key] )
+		formatString: #,0
+		lineageTag: 353effc6-2853-510b-97a5-df1a9efc14ab
+
+	measure 'Described Postings' = CALCULATE ( [Postings], fact_posting[has_description] = 1 )
+		formatString: #,0
+		lineageTag: 649bdd87-777d-5854-88f4-9b45c559fd14
+
+	measure 'Entry-level Postings' =
+			CALCULATE (
+			    [Postings],
+			    fact_posting[seniority] IN { "Entry level", "Intern" }
+			)
+		formatString: #,0
+		lineageTag: 4ba3d68e-830f-59da-a2ba-50189245678d
+
+	measure 'Entry-level Share' = DIVIDE ( [Entry-level Postings], [Postings] )
+		formatString: 0.0%
+		lineageTag: 09c7c9af-b446-5c12-afd0-79904e95c59d
+
+	measure 'Remote Postings' = CALCULATE ( [Postings], fact_posting[is_remote] = 1 )
+		formatString: #,0
+		lineageTag: 5b31b7e6-a5f7-52d5-952d-511bacbdd3c2
+
+	measure 'Remote Share' = DIVIDE ( [Remote Postings], [Postings] )
+		formatString: 0.0%
+		lineageTag: 8478c987-e62d-5ec7-ab0b-1069ffa1a373
+
+	measure 'Open Postings' = CALCULATE ( [Postings], fact_posting[is_closed] = 0 )
+		formatString: #,0
+		lineageTag: 11a77a56-74b8-5a3d-b0ee-38a42fcf426c
+
+	measure 'Closed Postings With Days' = COUNT ( fact_posting[days_open] )
+		formatString: #,0
+		lineageTag: 8d3c2e64-c816-5e84-a988-6cacf2c09822
+
+	measure 'Median Days Open' =
+			VAR ClosedWithDays =
+			    FILTER ( fact_posting, NOT ISBLANK ( fact_posting[days_open] ) )
+			RETURN
+			    MEDIANX ( ClosedWithDays, fact_posting[days_open] )
+		formatString: 0.0
+		lineageTag: d4aca1d6-6f4f-5dbb-906e-d97fc26f70cb
+
+	measure 'Postings with Skill' = CALCULATE ( [Postings], bridge_posting_skill )
+		formatString: #,0
+		lineageTag: bbb2e6ae-28b6-50fb-a5e7-5967e57ad340
+
+	measure 'Skill Share of Postings' = DIVIDE ( [Postings with Skill], [Described Postings] )
+		formatString: 0.0%
+		lineageTag: c6ebb85b-5f94-5847-81b1-a2cf95b9465e
+
+	measure 'Skill Share Entry' =
+			CALCULATE (
+			    [Skill Share of Postings],
+			    fact_posting[seniority] IN { "Entry level", "Intern" }
+			)
+		formatString: 0.0%
+		lineageTag: 2ff48270-35a8-5c5b-8ee1-d1b64f527dc2
+
+	measure 'Skill Share Senior' = CALCULATE ( [Skill Share of Postings], fact_posting[seniority] = "Senior" )
+		formatString: 0.0%
+		lineageTag: 63c132f3-8171-5f26-b7c6-103d1609b4c9
+
+	measure 'Skill Share Entry minus Senior' =
+			VAR EntryDen =
+			    CALCULATE ( [Described Postings], fact_posting[seniority] IN { "Entry level", "Intern" } )
+			VAR SeniorDen =
+			    CALCULATE ( [Described Postings], fact_posting[seniority] = "Senior" )
+			VAR EntryShare = [Skill Share Entry]
+			VAR SeniorShare = [Skill Share Senior]
+			RETURN
+			    IF (
+			        EntryDen > 0 && SeniorDen > 0
+			            && NOT ( ISBLANK ( EntryShare ) && ISBLANK ( SeniorShare ) ),
+			        COALESCE ( EntryShare, 0 ) - COALESCE ( SeniorShare, 0 )
+			    )
+		formatString: 0.0%
+		lineageTag: 57eac1b4-d1d4-53a2-a6b4-b10c7f9ba7ce
+
+	measure 'Top N Value' = SELECTEDVALUE ( 'TopN'[Value], 10 )
+		formatString: 0
+		lineageTag: 97f40dee-f9c9-5f13-afcb-d40d3f9b7065
+
+	measure 'Skill Rank' =
+			IF (
+			    ISINSCOPE ( dim_skill[skill] ),
+			    RANKX (
+			        ALLSELECTED ( dim_skill[skill] ),
+			        [Skill Share of Postings],
+			        ,
+			        DESC,
+			        DENSE
+			    )
+			)
+		formatString: 0
+		lineageTag: 03886da9-e564-54de-ad3c-0ad54fb133c7
+
+	measure 'Top N Skill Share' =
+			VAR N = [Top N Value]
+			RETURN
+			    IF (
+			        ISINSCOPE ( dim_skill[skill] ) && [Skill Rank] <= N,
+			        [Skill Share of Postings]
+			    )
+		formatString: 0.0%
+		lineageTag: aa0a9fb3-bd03-5107-a11d-224fbcd27bce
+
+	measure 'Postings by First Seen' =
+			CALCULATE (
+			    [Postings],
+			    USERELATIONSHIP ( fact_posting[first_seen_date], dim_date[date] )
+			)
+		formatString: #,0
+		lineageTag: 9669d166-1c2c-5115-8bb0-18df83af3517
+
+	measure 'Postings by Last Seen' =
+			CALCULATE (
+			    [Postings],
+			    USERELATIONSHIP ( fact_posting[last_seen_date], dim_date[date] )
+			)
+		formatString: #,0
+		lineageTag: bac2936d-80cd-585a-84f2-950111d1db56
+
+	column Placeholder
+		dataType: string
+		isHidden
+		lineageTag: 6e05fd6b-8c4d-53a9-966e-47dd5bf2dd3c
+		summarizeBy: none
+		sourceColumn: Placeholder
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Placeholder = text], {})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

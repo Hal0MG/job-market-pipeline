@@ -1,0 +1,1844 @@
+{
+  "base": {
+    "dbt_last_build": {
+      "generated_at": "2026-11-23T01:51:37.860086Z",
+      "models": 8,
+      "seeds": 1,
+      "tests": 19,
+      "tests_passed": 19
+    },
+    "skills_in_dictionary": 44,
+    "warehouse_rows_differing_from_repo_rules": 0,
+    "snapshot_postings": 221476,
+    "snapshot_companies": 2308,
+    "data_roles_repo_rules": 18349,
+    "data_roles_old_rules": 22515,
+    "ai_training_gigs_removed": 4166,
+    "four_family_before_cleanup": 11030,
+    "aggregator_postings_removed": 782,
+    "four_family_postings": 8976,
+    "duplicate_copies_collapsed": 1272,
+    "four_family_described": 7205,
+    "family_counts": {
+      "Analytics | Entry / intern": {
+        "postings": 202,
+        "described": 138
+      },
+      "Analytics | Mid / unspecified": {
+        "postings": 724,
+        "described": 391
+      },
+      "Analytics | Senior": {
+        "postings": 952,
+        "described": 675
+      },
+      "Data engineering | Entry / intern": {
+        "postings": 52,
+        "described": 42
+      },
+      "Data engineering | Mid / unspecified": {
+        "postings": 446,
+        "described": 300
+      },
+      "Data engineering | Senior": {
+        "postings": 486,
+        "described": 397
+      },
+      "Data science | Entry / intern": {
+        "postings": 251,
+        "described": 236
+      },
+      "Data science | Mid / unspecified": {
+        "postings": 655,
+        "described": 562
+      },
+      "Data science | Senior": {
+        "postings": 593,
+        "described": 488
+      },
+      "ML / AI | Entry / intern": {
+        "postings": 378,
+        "described": 332
+      },
+      "ML / AI | Mid / unspecified": {
+        "postings": 1707,
+        "described": 1507
+      },
+      "ML / AI | Senior": {
+        "postings": 2530,
+        "described": 2137
+      }
+    },
+    "other_data_roles": 7319,
+    "old_to_new_family": {
+      "Analytics -> Other data": 5224,
+      "Analytics -> Analytics": 2252,
+      "Analytics -> removed (AI-training gig)": 15,
+      "Data engineering -> Data engineering": 1197,
+      "Data engineering -> ML / AI": 3,
+      "Data engineering -> removed (AI-training gig)": 1,
+      "Data science -> Data science": 1748,
+      "Data science -> ML / AI": 10,
+      "Data science -> removed (AI-training gig)": 3,
+      "ML / AI -> ML / AI": 5687,
+      "ML / AI -> removed (AI-training gig)": 4146,
+      "ML / AI -> Other data": 1720,
+      "ML / AI -> Analytics": 33,
+      "ML / AI -> Data engineering": 4,
+      "ML / AI -> Data science": 2,
+      "Other data -> Other data": 375,
+      "Other data -> ML / AI": 94,
+      "Other data -> removed (AI-training gig)": 1
+    },
+    "old_ml_entry_level": [
+      701,
+      568
+    ],
+    "old_ml_entry_or_intern": [
+      1070,
+      568
+    ]
+  },
+  "q1_entry_skills": {
+    "Analytics": {
+      "n": 138,
+      "top": [
+        {
+          "skill": "SQL",
+          "postings": 75,
+          "share": 0.5435
+        },
+        {
+          "skill": "Python",
+          "postings": 70,
+          "share": 0.5072
+        },
+        {
+          "skill": "Excel",
+          "postings": 65,
+          "share": 0.471
+        },
+        {
+          "skill": "Stakeholders",
+          "postings": 63,
+          "share": 0.4565
+        },
+        {
+          "skill": "Statistics",
+          "postings": 55,
+          "share": 0.3986
+        },
+        {
+          "skill": "Dashboards",
+          "postings": 53,
+          "share": 0.3841
+        },
+        {
+          "skill": "Power BI",
+          "postings": 42,
+          "share": 0.3043
+        },
+        {
+          "skill": "Tableau",
+          "postings": 39,
+          "share": 0.2826
+        },
+        {
+          "skill": "Finance",
+          "postings": 30,
+          "share": 0.2174
+        },
+        {
+          "skill": "LLMs / GenAI",
+          "postings": 29,
+          "share": 0.2101
+        }
+      ]
+    },
+    "Data engineering": {
+      "n": 42,
+      "top": [
+        {
+          "skill": "SQL",
+          "postings": 37,
+          "share": 0.881
+        },
+        {
+          "skill": "Python",
+          "postings": 31,
+          "share": 0.7381
+        },
+        {
+          "skill": "ETL / pipelines",
+          "postings": 30,
+          "share": 0.7143
+        },
+        {
+          "skill": "Data quality",
+          "postings": 22,
+          "share": 0.5238
+        },
+        {
+          "skill": "Stakeholders",
+          "postings": 19,
+          "share": 0.4524
+        },
+        {
+          "skill": "AWS",
+          "postings": 16,
+          "share": 0.381
+        },
+        {
+          "skill": "LLMs / GenAI",
+          "postings": 15,
+          "share": 0.3571
+        },
+        {
+          "skill": "dbt",
+          "postings": 13,
+          "share": 0.3095
+        },
+        {
+          "skill": "Snowflake",
+          "postings": 12,
+          "share": 0.2857
+        },
+        {
+          "skill": "Dashboards",
+          "postings": 11,
+          "share": 0.2619
+        }
+      ]
+    },
+    "Data science": {
+      "n": 236,
+      "top": [
+        {
+          "skill": "Python",
+          "postings": 201,
+          "share": 0.8517
+        },
+        {
+          "skill": "Statistics",
+          "postings": 169,
+          "share": 0.7161
+        },
+        {
+          "skill": "Finance",
+          "postings": 161,
+          "share": 0.6822
+        },
+        {
+          "skill": "Machine learning",
+          "postings": 133,
+          "share": 0.5636
+        },
+        {
+          "skill": "SQL",
+          "postings": 80,
+          "share": 0.339
+        },
+        {
+          "skill": "R",
+          "postings": 51,
+          "share": 0.2161
+        },
+        {
+          "skill": "Stakeholders",
+          "postings": 47,
+          "share": 0.1992
+        },
+        {
+          "skill": "Forecasting",
+          "postings": 45,
+          "share": 0.1907
+        },
+        {
+          "skill": "Pricing",
+          "postings": 33,
+          "share": 0.1398
+        },
+        {
+          "skill": "LLMs / GenAI",
+          "postings": 33,
+          "share": 0.1398
+        }
+      ]
+    },
+    "ML / AI": {
+      "n": 332,
+      "top": [
+        {
+          "skill": "Python",
+          "postings": 274,
+          "share": 0.8253
+        },
+        {
+          "skill": "Machine learning",
+          "postings": 263,
+          "share": 0.7922
+        },
+        {
+          "skill": "LLMs / GenAI",
+          "postings": 195,
+          "share": 0.5873
+        },
+        {
+          "skill": "PyTorch",
+          "postings": 164,
+          "share": 0.494
+        },
+        {
+          "skill": "Deep learning",
+          "postings": 127,
+          "share": 0.3825
+        },
+        {
+          "skill": "Model deployment",
+          "postings": 122,
+          "share": 0.3675
+        },
+        {
+          "skill": "TensorFlow",
+          "postings": 81,
+          "share": 0.244
+        },
+        {
+          "skill": "Statistics",
+          "postings": 71,
+          "share": 0.2139
+        },
+        {
+          "skill": "NLP",
+          "postings": 70,
+          "share": 0.2108
+        },
+        {
+          "skill": "Computer vision",
+          "postings": 69,
+          "share": 0.2078
+        }
+      ]
+    },
+    "_all four families": {
+      "n": 748,
+      "top": [
+        {
+          "skill": "Python",
+          "postings": 576,
+          "share": 0.7701
+        },
+        {
+          "skill": "Machine learning",
+          "postings": 424,
+          "share": 0.5668
+        },
+        {
+          "skill": "Statistics",
+          "postings": 304,
+          "share": 0.4064
+        },
+        {
+          "skill": "LLMs / GenAI",
+          "postings": 272,
+          "share": 0.3636
+        },
+        {
+          "skill": "SQL",
+          "postings": 254,
+          "share": 0.3396
+        },
+        {
+          "skill": "Finance",
+          "postings": 231,
+          "share": 0.3088
+        },
+        {
+          "skill": "Stakeholders",
+          "postings": 187,
+          "share": 0.25
+        },
+        {
+          "skill": "PyTorch",
+          "postings": 173,
+          "share": 0.2313
+        },
+        {
+          "skill": "Model deployment",
+          "postings": 150,
+          "share": 0.2005
+        },
+        {
+          "skill": "Deep learning",
+          "postings": 144,
+          "share": 0.1925
+        }
+      ]
+    },
+    "_data science split": {
+      "n": 236,
+      "quant_titles": 153,
+      "quant_share": 0.6483,
+      "quant_with_finance": 147,
+      "non_quant_n": 83,
+      "non_quant_top": [
+        {
+          "skill": "Python",
+          "postings": 68,
+          "share": 0.8193
+        },
+        {
+          "skill": "Statistics",
+          "postings": 62,
+          "share": 0.747
+        },
+        {
+          "skill": "Machine learning",
+          "postings": 56,
+          "share": 0.6747
+        },
+        {
+          "skill": "SQL",
+          "postings": 53,
+          "share": 0.6386
+        },
+        {
+          "skill": "Stakeholders",
+          "postings": 36,
+          "share": 0.4337
+        },
+        {
+          "skill": "R",
+          "postings": 31,
+          "share": 0.3735
+        },
+        {
+          "skill": "LLMs / GenAI",
+          "postings": 25,
+          "share": 0.3012
+        },
+        {
+          "skill": "Forecasting",
+          "postings": 20,
+          "share": 0.241
+        },
+        {
+          "skill": "Dashboards",
+          "postings": 19,
+          "share": 0.2289
+        },
+        {
+          "skill": "Git",
+          "postings": 15,
+          "share": 0.1807
+        }
+      ]
+    }
+  },
+  "q2_entry_vs_senior": {
+    "min_n": 30,
+    "eligible_skills": 34,
+    "all_skills": 44,
+    "entry_n": 748,
+    "senior_n": 3697,
+    "ranked": [
+      {
+        "skill": "Excel",
+        "entry_postings": 100,
+        "entry_n": 748,
+        "senior_postings": 183,
+        "senior_n": 3697,
+        "entry_share": 0.1337,
+        "senior_share_raw": 0.0495,
+        "senior_share_family_adjusted": 0.0538,
+        "ratio": 2.485,
+        "ratio_raw": 2.701,
+        "eligible": true
+      },
+      {
+        "skill": "NLP",
+        "entry_postings": 95,
+        "entry_n": 748,
+        "senior_postings": 261,
+        "senior_n": 3697,
+        "entry_share": 0.127,
+        "senior_share_raw": 0.0706,
+        "senior_share_family_adjusted": 0.0708,
+        "ratio": 1.793,
+        "ratio_raw": 1.799,
+        "eligible": true
+      },
+      {
+        "skill": "Computer vision",
+        "entry_postings": 70,
+        "entry_n": 748,
+        "senior_postings": 244,
+        "senior_n": 3697,
+        "entry_share": 0.0936,
+        "senior_share_raw": 0.066,
+        "senior_share_family_adjusted": 0.056,
+        "ratio": 1.671,
+        "ratio_raw": 1.418,
+        "eligible": true
+      },
+      {
+        "skill": "PyTorch",
+        "entry_postings": 173,
+        "entry_n": 748,
+        "senior_postings": 597,
+        "senior_n": 3697,
+        "entry_share": 0.2313,
+        "senior_share_raw": 0.1615,
+        "senior_share_family_adjusted": 0.1451,
+        "ratio": 1.594,
+        "ratio_raw": 1.432,
+        "eligible": true
+      },
+      {
+        "skill": "Finance",
+        "entry_postings": 231,
+        "entry_n": 748,
+        "senior_postings": 628,
+        "senior_n": 3697,
+        "entry_share": 0.3088,
+        "senior_share_raw": 0.1699,
+        "senior_share_family_adjusted": 0.196,
+        "ratio": 1.576,
+        "ratio_raw": 1.818,
+        "eligible": true
+      },
+      {
+        "skill": "Deep learning",
+        "entry_postings": 144,
+        "entry_n": 748,
+        "senior_postings": 530,
+        "senior_n": 3697,
+        "entry_share": 0.1925,
+        "senior_share_raw": 0.1434,
+        "senior_share_family_adjusted": 0.132,
+        "ratio": 1.458,
+        "ratio_raw": 1.343,
+        "eligible": true
+      },
+      {
+        "skill": "Power BI",
+        "entry_postings": 68,
+        "entry_n": 748,
+        "senior_postings": 231,
+        "senior_n": 3697,
+        "entry_share": 0.0909,
+        "senior_share_raw": 0.0625,
+        "senior_share_family_adjusted": 0.0631,
+        "ratio": 1.44,
+        "ratio_raw": 1.455,
+        "eligible": true
+      },
+      {
+        "skill": "TensorFlow",
+        "entry_postings": 88,
+        "entry_n": 748,
+        "senior_postings": 327,
+        "senior_n": 3697,
+        "entry_share": 0.1176,
+        "senior_share_raw": 0.0885,
+        "senior_share_family_adjusted": 0.0847,
+        "ratio": 1.39,
+        "ratio_raw": 1.33,
+        "eligible": true
+      },
+      {
+        "skill": "Git",
+        "entry_postings": 113,
+        "entry_n": 748,
+        "senior_postings": 502,
+        "senior_n": 3697,
+        "entry_share": 0.1511,
+        "senior_share_raw": 0.1358,
+        "senior_share_family_adjusted": 0.1246,
+        "ratio": 1.213,
+        "ratio_raw": 1.113,
+        "eligible": true
+      },
+      {
+        "skill": "Python",
+        "entry_postings": 576,
+        "entry_n": 748,
+        "senior_postings": 2386,
+        "senior_n": 3697,
+        "entry_share": 0.7701,
+        "senior_share_raw": 0.6454,
+        "senior_share_family_adjusted": 0.6612,
+        "ratio": 1.165,
+        "ratio_raw": 1.193,
+        "eligible": true
+      },
+      {
+        "skill": "scikit-learn",
+        "entry_postings": 44,
+        "entry_n": 748,
+        "senior_postings": 151,
+        "senior_n": 3697,
+        "entry_share": 0.0588,
+        "senior_share_raw": 0.0408,
+        "senior_share_family_adjusted": 0.0522,
+        "ratio": 1.127,
+        "ratio_raw": 1.44,
+        "eligible": true
+      },
+      {
+        "skill": "Statistics",
+        "entry_postings": 304,
+        "entry_n": 748,
+        "senior_postings": 976,
+        "senior_n": 3697,
+        "entry_share": 0.4064,
+        "senior_share_raw": 0.264,
+        "senior_share_family_adjusted": 0.3778,
+        "ratio": 1.076,
+        "ratio_raw": 1.539,
+        "eligible": true
+      },
+      {
+        "skill": "Machine learning",
+        "entry_postings": 424,
+        "entry_n": 748,
+        "senior_postings": 2103,
+        "senior_n": 3697,
+        "entry_share": 0.5668,
+        "senior_share_raw": 0.5688,
+        "senior_share_family_adjusted": 0.5722,
+        "ratio": 0.991,
+        "ratio_raw": 0.996,
+        "eligible": true
+      },
+      {
+        "skill": "R",
+        "entry_postings": 80,
+        "entry_n": 748,
+        "senior_postings": 269,
+        "senior_n": 3697,
+        "entry_share": 0.107,
+        "senior_share_raw": 0.0728,
+        "senior_share_family_adjusted": 0.1161,
+        "ratio": 0.921,
+        "ratio_raw": 1.47,
+        "eligible": true
+      },
+      {
+        "skill": "Supply chain",
+        "entry_postings": 45,
+        "entry_n": 748,
+        "senior_postings": 233,
+        "senior_n": 3697,
+        "entry_share": 0.0602,
+        "senior_share_raw": 0.063,
+        "senior_share_family_adjusted": 0.0662,
+        "ratio": 0.909,
+        "ratio_raw": 0.955,
+        "eligible": true
+      },
+      {
+        "skill": "Tableau",
+        "entry_postings": 62,
+        "entry_n": 748,
+        "senior_postings": 317,
+        "senior_n": 3697,
+        "entry_share": 0.0829,
+        "senior_share_raw": 0.0857,
+        "senior_share_family_adjusted": 0.0923,
+        "ratio": 0.898,
+        "ratio_raw": 0.967,
+        "eligible": true
+      },
+      {
+        "skill": "Dashboards",
+        "entry_postings": 105,
+        "entry_n": 748,
+        "senior_postings": 549,
+        "senior_n": 3697,
+        "entry_share": 0.1404,
+        "senior_share_raw": 0.1485,
+        "senior_share_family_adjusted": 0.1602,
+        "ratio": 0.876,
+        "ratio_raw": 0.945,
+        "eligible": true
+      },
+      {
+        "skill": "Forecasting",
+        "entry_postings": 98,
+        "entry_n": 748,
+        "senior_postings": 431,
+        "senior_n": 3697,
+        "entry_share": 0.131,
+        "senior_share_raw": 0.1166,
+        "senior_share_family_adjusted": 0.1501,
+        "ratio": 0.873,
+        "ratio_raw": 1.124,
+        "eligible": true
+      },
+      {
+        "skill": "LLMs / GenAI",
+        "entry_postings": 272,
+        "entry_n": 748,
+        "senior_postings": 1818,
+        "senior_n": 3697,
+        "entry_share": 0.3636,
+        "senior_share_raw": 0.4918,
+        "senior_share_family_adjusted": 0.4339,
+        "ratio": 0.838,
+        "ratio_raw": 0.739,
+        "eligible": true
+      },
+      {
+        "skill": "SQL",
+        "entry_postings": 254,
+        "entry_n": 748,
+        "senior_postings": 1464,
+        "senior_n": 3697,
+        "entry_share": 0.3396,
+        "senior_share_raw": 0.396,
+        "senior_share_family_adjusted": 0.4409,
+        "ratio": 0.77,
+        "ratio_raw": 0.858,
+        "eligible": true
+      },
+      {
+        "skill": "ETL / pipelines",
+        "entry_postings": 135,
+        "entry_n": 748,
+        "senior_postings": 1058,
+        "senior_n": 3697,
+        "entry_share": 0.1805,
+        "senior_share_raw": 0.2862,
+        "senior_share_family_adjusted": 0.2609,
+        "ratio": 0.692,
+        "ratio_raw": 0.631,
+        "eligible": true
+      },
+      {
+        "skill": "Pricing",
+        "entry_postings": 40,
+        "entry_n": 748,
+        "senior_postings": 222,
+        "senior_n": 3697,
+        "entry_share": 0.0535,
+        "senior_share_raw": 0.06,
+        "senior_share_family_adjusted": 0.0821,
+        "ratio": 0.651,
+        "ratio_raw": 0.891,
+        "eligible": true
+      },
+      {
+        "skill": "Data quality",
+        "entry_postings": 78,
+        "entry_n": 748,
+        "senior_postings": 657,
+        "senior_n": 3697,
+        "entry_share": 0.1043,
+        "senior_share_raw": 0.1777,
+        "senior_share_family_adjusted": 0.1682,
+        "ratio": 0.62,
+        "ratio_raw": 0.587,
+        "eligible": true
+      },
+      {
+        "skill": "AWS",
+        "entry_postings": 96,
+        "entry_n": 748,
+        "senior_postings": 978,
+        "senior_n": 3697,
+        "entry_share": 0.1283,
+        "senior_share_raw": 0.2645,
+        "senior_share_family_adjusted": 0.2257,
+        "ratio": 0.569,
+        "ratio_raw": 0.485,
+        "eligible": true
+      },
+      {
+        "skill": "Spark",
+        "entry_postings": 51,
+        "entry_n": 748,
+        "senior_postings": 485,
+        "senior_n": 3697,
+        "entry_share": 0.0682,
+        "senior_share_raw": 0.1312,
+        "senior_share_family_adjusted": 0.1242,
+        "ratio": 0.549,
+        "ratio_raw": 0.52,
+        "eligible": true
+      },
+      {
+        "skill": "Model deployment",
+        "entry_postings": 150,
+        "entry_n": 748,
+        "senior_postings": 1477,
+        "senior_n": 3697,
+        "entry_share": 0.2005,
+        "senior_share_raw": 0.3995,
+        "senior_share_family_adjusted": 0.3693,
+        "ratio": 0.543,
+        "ratio_raw": 0.502,
+        "eligible": true
+      },
+      {
+        "skill": "Snowflake",
+        "entry_postings": 41,
+        "entry_n": 748,
+        "senior_postings": 408,
+        "senior_n": 3697,
+        "entry_share": 0.0548,
+        "senior_share_raw": 0.1104,
+        "senior_share_family_adjusted": 0.1034,
+        "ratio": 0.53,
+        "ratio_raw": 0.497,
+        "eligible": true
+      },
+      {
+        "skill": "GCP / BigQuery",
+        "entry_postings": 71,
+        "entry_n": 748,
+        "senior_postings": 745,
+        "senior_n": 3697,
+        "entry_share": 0.0949,
+        "senior_share_raw": 0.2015,
+        "senior_share_family_adjusted": 0.183,
+        "ratio": 0.519,
+        "ratio_raw": 0.471,
+        "eligible": true
+      },
+      {
+        "skill": "Databricks",
+        "entry_postings": 44,
+        "entry_n": 748,
+        "senior_postings": 438,
+        "senior_n": 3697,
+        "entry_share": 0.0588,
+        "senior_share_raw": 0.1185,
+        "senior_share_family_adjusted": 0.1142,
+        "ratio": 0.515,
+        "ratio_raw": 0.497,
+        "eligible": true
+      },
+      {
+        "skill": "Docker / Kubernetes",
+        "entry_postings": 51,
+        "entry_n": 748,
+        "senior_postings": 657,
+        "senior_n": 3697,
+        "entry_share": 0.0682,
+        "senior_share_raw": 0.1777,
+        "senior_share_family_adjusted": 0.1378,
+        "ratio": 0.495,
+        "ratio_raw": 0.384,
+        "eligible": true
+      },
+      {
+        "skill": "Marketing analytics",
+        "entry_postings": 37,
+        "entry_n": 748,
+        "senior_postings": 292,
+        "senior_n": 3697,
+        "entry_share": 0.0495,
+        "senior_share_raw": 0.079,
+        "senior_share_family_adjusted": 0.1005,
+        "ratio": 0.492,
+        "ratio_raw": 0.626,
+        "eligible": true
+      },
+      {
+        "skill": "Stakeholders",
+        "entry_postings": 187,
+        "entry_n": 748,
+        "senior_postings": 1835,
+        "senior_n": 3697,
+        "entry_share": 0.25,
+        "senior_share_raw": 0.4963,
+        "senior_share_family_adjusted": 0.5369,
+        "ratio": 0.466,
+        "ratio_raw": 0.504,
+        "eligible": true
+      },
+      {
+        "skill": "Azure",
+        "entry_postings": 43,
+        "entry_n": 748,
+        "senior_postings": 576,
+        "senior_n": 3697,
+        "entry_share": 0.0575,
+        "senior_share_raw": 0.1558,
+        "senior_share_family_adjusted": 0.1286,
+        "ratio": 0.447,
+        "ratio_raw": 0.369,
+        "eligible": true
+      },
+      {
+        "skill": "Experimentation",
+        "entry_postings": 31,
+        "entry_n": 748,
+        "senior_postings": 358,
+        "senior_n": 3697,
+        "entry_share": 0.0414,
+        "senior_share_raw": 0.0968,
+        "senior_share_family_adjusted": 0.1313,
+        "ratio": 0.316,
+        "ratio_raw": 0.428,
+        "eligible": true
+      }
+    ],
+    "excluded": [
+      "Product analytics",
+      "Optimization",
+      "Looker",
+      "Scala",
+      "Salesforce",
+      "Causal inference",
+      "Airflow",
+      "A/B testing",
+      "Kafka",
+      "dbt"
+    ]
+  },
+  "q3_cooccurrence": {
+    "n_described": 7205,
+    "n_sql": 2649,
+    "sql_share": 0.3677,
+    "excel_given_sql": 0.1008,
+    "dbt_given_sql": 0.1906,
+    "excel_postings": 439,
+    "dbt_postings": 537,
+    "n_sql_excel_no_dbt": 256,
+    "n_sql_dbt_no_excel": 494,
+    "n_excel_and_dbt": 11,
+    "with_sql": [
+      {
+        "skill": "Python",
+        "postings": 2199,
+        "share_of_sql_postings": 0.8301,
+        "share_of_all_postings": 0.6788,
+        "lift": 1.223
+      },
+      {
+        "skill": "Stakeholders",
+        "postings": 1587,
+        "share_of_sql_postings": 0.5991,
+        "share_of_all_postings": 0.4075,
+        "lift": 1.47
+      },
+      {
+        "skill": "Machine learning",
+        "postings": 1156,
+        "share_of_sql_postings": 0.4364,
+        "share_of_all_postings": 0.5566,
+        "lift": 0.784
+      },
+      {
+        "skill": "ETL / pipelines",
+        "postings": 1139,
+        "share_of_sql_postings": 0.43,
+        "share_of_all_postings": 0.2691,
+        "lift": 1.598
+      },
+      {
+        "skill": "Statistics",
+        "postings": 1033,
+        "share_of_sql_postings": 0.39,
+        "share_of_all_postings": 0.2759,
+        "lift": 1.413
+      },
+      {
+        "skill": "LLMs / GenAI",
+        "postings": 988,
+        "share_of_sql_postings": 0.373,
+        "share_of_all_postings": 0.4437,
+        "lift": 0.841
+      },
+      {
+        "skill": "Data quality",
+        "postings": 895,
+        "share_of_sql_postings": 0.3379,
+        "share_of_all_postings": 0.1724,
+        "lift": 1.96
+      },
+      {
+        "skill": "AWS",
+        "postings": 815,
+        "share_of_sql_postings": 0.3077,
+        "share_of_all_postings": 0.2237,
+        "lift": 1.375
+      },
+      {
+        "skill": "Dashboards",
+        "postings": 799,
+        "share_of_sql_postings": 0.3016,
+        "share_of_all_postings": 0.1481,
+        "lift": 2.037
+      },
+      {
+        "skill": "Finance",
+        "postings": 706,
+        "share_of_sql_postings": 0.2665,
+        "share_of_all_postings": 0.2115,
+        "lift": 1.26
+      },
+      {
+        "skill": "Model deployment",
+        "postings": 668,
+        "share_of_sql_postings": 0.2522,
+        "share_of_all_postings": 0.3471,
+        "lift": 0.726
+      },
+      {
+        "skill": "GCP / BigQuery",
+        "postings": 623,
+        "share_of_sql_postings": 0.2352,
+        "share_of_all_postings": 0.1749,
+        "lift": 1.345
+      },
+      {
+        "skill": "Git",
+        "postings": 587,
+        "share_of_sql_postings": 0.2216,
+        "share_of_all_postings": 0.1412,
+        "lift": 1.57
+      },
+      {
+        "skill": "Snowflake",
+        "postings": 519,
+        "share_of_sql_postings": 0.1959,
+        "share_of_all_postings": 0.0885,
+        "lift": 2.213
+      },
+      {
+        "skill": "Spark",
+        "postings": 518,
+        "share_of_sql_postings": 0.1955,
+        "share_of_all_postings": 0.109,
+        "lift": 1.795
+      },
+      {
+        "skill": "dbt",
+        "postings": 505,
+        "share_of_sql_postings": 0.1906,
+        "share_of_all_postings": 0.0745,
+        "lift": 2.558
+      },
+      {
+        "skill": "Tableau",
+        "postings": 504,
+        "share_of_sql_postings": 0.1903,
+        "share_of_all_postings": 0.0786,
+        "lift": 2.422
+      },
+      {
+        "skill": "Forecasting",
+        "postings": 459,
+        "share_of_sql_postings": 0.1733,
+        "share_of_all_postings": 0.1162,
+        "lift": 1.492
+      },
+      {
+        "skill": "Databricks",
+        "postings": 446,
+        "share_of_sql_postings": 0.1684,
+        "share_of_all_postings": 0.0937,
+        "lift": 1.797
+      },
+      {
+        "skill": "Airflow",
+        "postings": 433,
+        "share_of_sql_postings": 0.1635,
+        "share_of_all_postings": 0.0795,
+        "lift": 2.055
+      },
+      {
+        "skill": "Azure",
+        "postings": 416,
+        "share_of_sql_postings": 0.157,
+        "share_of_all_postings": 0.1287,
+        "lift": 1.221
+      },
+      {
+        "skill": "Docker / Kubernetes",
+        "postings": 399,
+        "share_of_sql_postings": 0.1506,
+        "share_of_all_postings": 0.1529,
+        "lift": 0.985
+      },
+      {
+        "skill": "Power BI",
+        "postings": 376,
+        "share_of_sql_postings": 0.1419,
+        "share_of_all_postings": 0.0638,
+        "lift": 2.223
+      },
+      {
+        "skill": "R",
+        "postings": 367,
+        "share_of_sql_postings": 0.1385,
+        "share_of_all_postings": 0.0683,
+        "lift": 2.029
+      },
+      {
+        "skill": "Product analytics",
+        "postings": 353,
+        "share_of_sql_postings": 0.1333,
+        "share_of_all_postings": 0.0652,
+        "lift": 2.043
+      },
+      {
+        "skill": "Looker",
+        "postings": 333,
+        "share_of_sql_postings": 0.1257,
+        "share_of_all_postings": 0.05,
+        "lift": 2.516
+      },
+      {
+        "skill": "Causal inference",
+        "postings": 322,
+        "share_of_sql_postings": 0.1216,
+        "share_of_all_postings": 0.0597,
+        "lift": 2.037
+      },
+      {
+        "skill": "Experimentation",
+        "postings": 305,
+        "share_of_sql_postings": 0.1151,
+        "share_of_all_postings": 0.0768,
+        "lift": 1.5
+      },
+      {
+        "skill": "Marketing analytics",
+        "postings": 294,
+        "share_of_sql_postings": 0.111,
+        "share_of_all_postings": 0.0616,
+        "lift": 1.801
+      },
+      {
+        "skill": "A/B testing",
+        "postings": 280,
+        "share_of_sql_postings": 0.1057,
+        "share_of_all_postings": 0.0541,
+        "lift": 1.953
+      },
+      {
+        "skill": "Excel",
+        "postings": 267,
+        "share_of_sql_postings": 0.1008,
+        "share_of_all_postings": 0.0609,
+        "lift": 1.654
+      },
+      {
+        "skill": "Kafka",
+        "postings": 229,
+        "share_of_sql_postings": 0.0864,
+        "share_of_all_postings": 0.0471,
+        "lift": 1.837
+      },
+      {
+        "skill": "Pricing",
+        "postings": 210,
+        "share_of_sql_postings": 0.0793,
+        "share_of_all_postings": 0.0576,
+        "lift": 1.376
+      },
+      {
+        "skill": "Supply chain",
+        "postings": 209,
+        "share_of_sql_postings": 0.0789,
+        "share_of_all_postings": 0.0576,
+        "lift": 1.37
+      },
+      {
+        "skill": "PyTorch",
+        "postings": 184,
+        "share_of_sql_postings": 0.0695,
+        "share_of_all_postings": 0.1739,
+        "lift": 0.399
+      },
+      {
+        "skill": "scikit-learn",
+        "postings": 177,
+        "share_of_sql_postings": 0.0668,
+        "share_of_all_postings": 0.044,
+        "lift": 1.519
+      },
+      {
+        "skill": "Deep learning",
+        "postings": 163,
+        "share_of_sql_postings": 0.0615,
+        "share_of_all_postings": 0.1477,
+        "lift": 0.417
+      },
+      {
+        "skill": "NLP",
+        "postings": 158,
+        "share_of_sql_postings": 0.0596,
+        "share_of_all_postings": 0.0756,
+        "lift": 0.789
+      },
+      {
+        "skill": "TensorFlow",
+        "postings": 147,
+        "share_of_sql_postings": 0.0555,
+        "share_of_all_postings": 0.0901,
+        "lift": 0.616
+      },
+      {
+        "skill": "Salesforce",
+        "postings": 144,
+        "share_of_sql_postings": 0.0544,
+        "share_of_all_postings": 0.0348,
+        "lift": 1.56
+      },
+      {
+        "skill": "Scala",
+        "postings": 106,
+        "share_of_sql_postings": 0.04,
+        "share_of_all_postings": 0.0247,
+        "lift": 1.62
+      },
+      {
+        "skill": "Optimization",
+        "postings": 84,
+        "share_of_sql_postings": 0.0317,
+        "share_of_all_postings": 0.0278,
+        "lift": 1.142
+      },
+      {
+        "skill": "Computer vision",
+        "postings": 48,
+        "share_of_sql_postings": 0.0181,
+        "share_of_all_postings": 0.0697,
+        "lift": 0.26
+      }
+    ],
+    "excel_vs_dbt": [
+      {
+        "skill": "Snowflake",
+        "sql_excel_share": 0.0898,
+        "sql_dbt_share": 0.5223,
+        "diff": -0.4324
+      },
+      {
+        "skill": "Airflow",
+        "sql_excel_share": 0.0156,
+        "sql_dbt_share": 0.4474,
+        "diff": -0.4317
+      },
+      {
+        "skill": "AWS",
+        "sql_excel_share": 0.0938,
+        "sql_dbt_share": 0.4555,
+        "diff": -0.3617
+      },
+      {
+        "skill": "ETL / pipelines",
+        "sql_excel_share": 0.2812,
+        "sql_dbt_share": 0.6397,
+        "diff": -0.3584
+      },
+      {
+        "skill": "GCP / BigQuery",
+        "sql_excel_share": 0.1055,
+        "sql_dbt_share": 0.4291,
+        "diff": -0.3237
+      },
+      {
+        "skill": "Git",
+        "sql_excel_share": 0.0664,
+        "sql_dbt_share": 0.3806,
+        "diff": -0.3142
+      },
+      {
+        "skill": "LLMs / GenAI",
+        "sql_excel_share": 0.1406,
+        "sql_dbt_share": 0.3927,
+        "diff": -0.2521
+      },
+      {
+        "skill": "Python",
+        "sql_excel_share": 0.6133,
+        "sql_dbt_share": 0.8502,
+        "diff": -0.2369
+      },
+      {
+        "skill": "Data quality",
+        "sql_excel_share": 0.3477,
+        "sql_dbt_share": 0.5567,
+        "diff": -0.209
+      },
+      {
+        "skill": "Databricks",
+        "sql_excel_share": 0.0586,
+        "sql_dbt_share": 0.2449,
+        "diff": -0.1863
+      },
+      {
+        "skill": "Machine learning",
+        "sql_excel_share": 0.1641,
+        "sql_dbt_share": 0.3441,
+        "diff": -0.1801
+      },
+      {
+        "skill": "Model deployment",
+        "sql_excel_share": 0.0156,
+        "sql_dbt_share": 0.1943,
+        "diff": -0.1787
+      },
+      {
+        "skill": "Spark",
+        "sql_excel_share": 0.0508,
+        "sql_dbt_share": 0.2126,
+        "diff": -0.1618
+      },
+      {
+        "skill": "Kafka",
+        "sql_excel_share": 0.0,
+        "sql_dbt_share": 0.1336,
+        "diff": -0.1336
+      },
+      {
+        "skill": "Docker / Kubernetes",
+        "sql_excel_share": 0.0117,
+        "sql_dbt_share": 0.1275,
+        "diff": -0.1158
+      },
+      {
+        "skill": "Azure",
+        "sql_excel_share": 0.082,
+        "sql_dbt_share": 0.1741,
+        "diff": -0.0921
+      },
+      {
+        "skill": "Looker",
+        "sql_excel_share": 0.1914,
+        "sql_dbt_share": 0.2773,
+        "diff": -0.0859
+      },
+      {
+        "skill": "Causal inference",
+        "sql_excel_share": 0.0234,
+        "sql_dbt_share": 0.1032,
+        "diff": -0.0798
+      },
+      {
+        "skill": "Product analytics",
+        "sql_excel_share": 0.1484,
+        "sql_dbt_share": 0.2126,
+        "diff": -0.0641
+      },
+      {
+        "skill": "Experimentation",
+        "sql_excel_share": 0.043,
+        "sql_dbt_share": 0.1053,
+        "diff": -0.0623
+      },
+      {
+        "skill": "Stakeholders",
+        "sql_excel_share": 0.6641,
+        "sql_dbt_share": 0.7126,
+        "diff": -0.0485
+      },
+      {
+        "skill": "Scala",
+        "sql_excel_share": 0.0039,
+        "sql_dbt_share": 0.0425,
+        "diff": -0.0386
+      },
+      {
+        "skill": "A/B testing",
+        "sql_excel_share": 0.0859,
+        "sql_dbt_share": 0.1093,
+        "diff": -0.0234
+      },
+      {
+        "skill": "scikit-learn",
+        "sql_excel_share": 0.0039,
+        "sql_dbt_share": 0.0263,
+        "diff": -0.0224
+      },
+      {
+        "skill": "PyTorch",
+        "sql_excel_share": 0.0,
+        "sql_dbt_share": 0.0162,
+        "diff": -0.0162
+      },
+      {
+        "skill": "TensorFlow",
+        "sql_excel_share": 0.0039,
+        "sql_dbt_share": 0.0061,
+        "diff": -0.0022
+      },
+      {
+        "skill": "Computer vision",
+        "sql_excel_share": 0.0,
+        "sql_dbt_share": 0.002,
+        "diff": -0.002
+      },
+      {
+        "skill": "Deep learning",
+        "sql_excel_share": 0.0234,
+        "sql_dbt_share": 0.0142,
+        "diff": 0.0093
+      },
+      {
+        "skill": "Salesforce",
+        "sql_excel_share": 0.0781,
+        "sql_dbt_share": 0.0648,
+        "diff": 0.0133
+      },
+      {
+        "skill": "NLP",
+        "sql_excel_share": 0.0273,
+        "sql_dbt_share": 0.0101,
+        "diff": 0.0172
+      },
+      {
+        "skill": "Finance",
+        "sql_excel_share": 0.2969,
+        "sql_dbt_share": 0.2632,
+        "diff": 0.0337
+      },
+      {
+        "skill": "Supply chain",
+        "sql_excel_share": 0.1133,
+        "sql_dbt_share": 0.0769,
+        "diff": 0.0364
+      },
+      {
+        "skill": "Pricing",
+        "sql_excel_share": 0.1016,
+        "sql_dbt_share": 0.0648,
+        "diff": 0.0368
+      },
+      {
+        "skill": "Optimization",
+        "sql_excel_share": 0.0508,
+        "sql_dbt_share": 0.0101,
+        "diff": 0.0407
+      },
+      {
+        "skill": "Forecasting",
+        "sql_excel_share": 0.2148,
+        "sql_dbt_share": 0.1599,
+        "diff": 0.0549
+      },
+      {
+        "skill": "Marketing analytics",
+        "sql_excel_share": 0.207,
+        "sql_dbt_share": 0.1154,
+        "diff": 0.0916
+      },
+      {
+        "skill": "Statistics",
+        "sql_excel_share": 0.4062,
+        "sql_dbt_share": 0.2632,
+        "diff": 0.1431
+      },
+      {
+        "skill": "Dashboards",
+        "sql_excel_share": 0.5664,
+        "sql_dbt_share": 0.4028,
+        "diff": 0.1636
+      },
+      {
+        "skill": "R",
+        "sql_excel_share": 0.2656,
+        "sql_dbt_share": 0.0911,
+        "diff": 0.1745
+      },
+      {
+        "skill": "Tableau",
+        "sql_excel_share": 0.4883,
+        "sql_dbt_share": 0.2429,
+        "diff": 0.2454
+      },
+      {
+        "skill": "Power BI",
+        "sql_excel_share": 0.4492,
+        "sql_dbt_share": 0.1215,
+        "diff": 0.3278
+      }
+    ],
+    "min_pair_support": 100,
+    "strongest_pairs": [
+      {
+        "a": "Power BI",
+        "b": "Tableau",
+        "postings": 311,
+        "lift": 8.61
+      },
+      {
+        "a": "Looker",
+        "b": "Tableau",
+        "postings": 235,
+        "lift": 8.31
+      },
+      {
+        "a": "Causal inference",
+        "b": "Experimentation",
+        "postings": 223,
+        "lift": 6.76
+      },
+      {
+        "a": "A/B testing",
+        "b": "Causal inference",
+        "postings": 154,
+        "lift": 6.62
+      },
+      {
+        "a": "A/B testing",
+        "b": "Experimentation",
+        "postings": 185,
+        "lift": 6.18
+      },
+      {
+        "a": "Looker",
+        "b": "Power BI",
+        "postings": 140,
+        "lift": 6.09
+      },
+      {
+        "a": "Scala",
+        "b": "Spark",
+        "postings": 116,
+        "lift": 5.98
+      },
+      {
+        "a": "TensorFlow",
+        "b": "scikit-learn",
+        "postings": 168,
+        "lift": 5.88
+      },
+      {
+        "a": "Excel",
+        "b": "Power BI",
+        "postings": 164,
+        "lift": 5.85
+      },
+      {
+        "a": "Snowflake",
+        "b": "dbt",
+        "postings": 276,
+        "lift": 5.8
+      },
+      {
+        "a": "Airflow",
+        "b": "Kafka",
+        "postings": 152,
+        "lift": 5.64
+      },
+      {
+        "a": "Airflow",
+        "b": "dbt",
+        "postings": 241,
+        "lift": 5.64
+      }
+    ]
+  },
+  "q4_companies": {
+    "open_entry_intern_total": 826,
+    "companies_with_any": 377,
+    "top": [
+      {
+        "company": "Bosch Group",
+        "open_entry_intern": 21,
+        "interns": 20,
+        "entry": 1,
+        "main_family": "ML / AI"
+      },
+      {
+        "company": "Waymo",
+        "open_entry_intern": 20,
+        "interns": 20,
+        "entry": 0,
+        "main_family": "ML / AI"
+      },
+      {
+        "company": "Jump Trading",
+        "open_entry_intern": 16,
+        "interns": 16,
+        "entry": 0,
+        "main_family": "Data science"
+      },
+      {
+        "company": "NielsenIQ",
+        "open_entry_intern": 14,
+        "interns": 4,
+        "entry": 10,
+        "main_family": "Analytics"
+      },
+      {
+        "company": "IMC",
+        "open_entry_intern": 11,
+        "interns": 9,
+        "entry": 2,
+        "main_family": "Data science"
+      },
+      {
+        "company": "NCS",
+        "open_entry_intern": 11,
+        "interns": 6,
+        "entry": 5,
+        "main_family": "ML / AI"
+      },
+      {
+        "company": "Pinterest",
+        "open_entry_intern": 11,
+        "interns": 8,
+        "entry": 3,
+        "main_family": "ML / AI"
+      },
+      {
+        "company": "Tower Research Capital",
+        "open_entry_intern": 11,
+        "interns": 10,
+        "entry": 1,
+        "main_family": "Data science"
+      },
+      {
+        "company": "Celonis",
+        "open_entry_intern": 10,
+        "interns": 3,
+        "entry": 7,
+        "main_family": "ML / AI"
+      },
+      {
+        "company": "DV Trading",
+        "open_entry_intern": 10,
+        "interns": 6,
+        "entry": 4,
+        "main_family": "Data science"
+      },
+      {
+        "company": "Point72",
+        "open_entry_intern": 10,
+        "interns": 10,
+        "entry": 0,
+        "main_family": "Data science"
+      },
+      {
+        "company": "Toyota Research Institute",
+        "open_entry_intern": 10,
+        "interns": 10,
+        "entry": 0,
+        "main_family": "ML / AI"
+      },
+      {
+        "company": "Eurofins",
+        "open_entry_intern": 8,
+        "interns": 3,
+        "entry": 5,
+        "main_family": "Analytics"
+      },
+      {
+        "company": "Qube Research & Technologies",
+        "open_entry_intern": 8,
+        "interns": 7,
+        "entry": 1,
+        "main_family": "Data science"
+      },
+      {
+        "company": "Ekimetrics",
+        "open_entry_intern": 7,
+        "interns": 5,
+        "entry": 2,
+        "main_family": "Data science"
+      }
+    ],
+    "top10_share": 0.1634
+  },
+  "q5_lifetime": {
+    "n": 441,
+    "median": 47.0,
+    "p25": 16.0,
+    "p75": 83.0,
+    "postings_with_posted_date": 8958,
+    "closed_share_of_postings_with_date": 0.0492,
+    "closed_within_14_share_of_postings_with_date": 0.0116,
+    "closed_last_seen_runs_utc": [
+      "2026-11-18 01:00",
+      "2026-11-18 06:00",
+      "2026-11-18 15:00",
+      "2026-11-18 18:00",
+      "2026-11-18 22:00"
+    ],
+    "next_run_after_closures_utc": "2026-11-22 04:00",
+    "share_within_7": 0.1361,
+    "share_within_14": 0.2358,
+    "share_within_30": 0.3741,
+    "share_over_90": 0.2222,
+    "share_over_180": 0.0884,
+    "closed_postings_all": 441,
+    "last_seen_range": [
+      "2026-11-17",
+      "2026-11-18"
+    ],
+    "by_level": {
+      "Entry / intern": {
+        "n": 57,
+        "median": 35.0,
+        "share_within_30": 0.4912
+      },
+      "Mid / unspecified": {
+        "n": 155,
+        "median": 45.0,
+        "share_within_30": 0.3935
+      },
+      "Senior": {
+        "n": 229,
+        "median": 49.0,
+        "share_within_30": 0.3319
+      }
+    },
+    "by_ats": {
+      "greenhouse": {
+        "n": 213,
+        "median": 62.0
+      },
+      "smartrecruiters": {
+        "n": 109,
+        "median": 27.0
+      },
+      "ashby": {
+        "n": 100,
+        "median": 31.0
+      },
+      "lever": {
+        "n": 19,
+        "median": 62.0
+      }
+    },
+    "open_n": 8525,
+    "open_median_age": 64.0
+  },
+  "q6_remote": {
+    "n": 8976,
+    "share": 0.2185,
+    "by_family": {
+      "ML / AI": {
+        "n": 4615,
+        "share": 0.2631
+      },
+      "Data science": {
+        "n": 1499,
+        "share": 0.1648
+      },
+      "Data engineering": {
+        "n": 984,
+        "share": 0.2083
+      },
+      "Analytics": {
+        "n": 1878,
+        "share": 0.1571
+      }
+    },
+    "by_level": {
+      "Entry / intern": {
+        "n": 883,
+        "share": 0.0838
+      },
+      "Senior": {
+        "n": 4561,
+        "share": 0.2589
+      },
+      "Mid / unspecified": {
+        "n": 3532,
+        "share": 0.1999
+      }
+    },
+    "grid": {
+      "Data science | Entry / intern": {
+        "n": 251,
+        "share": 0.0199
+      },
+      "Data engineering | Entry / intern": {
+        "n": 52,
+        "share": 0.1346
+      },
+      "Analytics | Senior": {
+        "n": 952,
+        "share": 0.1922
+      },
+      "ML / AI | Senior": {
+        "n": 2530,
+        "share": 0.2798
+      },
+      "Analytics | Mid / unspecified": {
+        "n": 724,
+        "share": 0.1257
+      },
+      "Data engineering | Senior": {
+        "n": 486,
+        "share": 0.2695
+      },
+      "Data science | Mid / unspecified": {
+        "n": 655,
+        "share": 0.1267
+      },
+      "Data engineering | Mid / unspecified": {
+        "n": 446,
+        "share": 0.1502
+      },
+      "Data science | Senior": {
+        "n": 593,
+        "share": 0.2681
+      },
+      "ML / AI | Mid / unspecified": {
+        "n": 1707,
+        "share": 0.2724
+      },
+      "ML / AI | Entry / intern": {
+        "n": 378,
+        "share": 0.1085
+      },
+      "Analytics | Entry / intern": {
+        "n": 202,
+        "share": 0.104
+      }
+    },
+    "all_data_roles_n": 18349,
+    "all_data_roles_share": 0.251
+  },
+  "classification_check": {
+    "sample": 120,
+    "measures": "precision of four-family labels (no recall)",
+    "labels_from": "LLM reviewers, not a human",
+    "aggregator_rows_in_sample": 5,
+    "entry": {
+      "labelled": 60,
+      "family_ok": 56,
+      "seniority_ok": 60
+    },
+    "other": {
+      "labelled": 60,
+      "family_ok": 53,
+      "seniority_ok": 57
+    },
+    "frame_postings": 11030,
+    "frame_entry_share": 0.0857,
+    "family_ok_weighted": 0.8876,
+    "seniority_ok_weighted": 0.9543
+  },
+  "derived": {
+    "gig_share_of_old_data_roles": 0.185,
+    "old_ml_entry_gig_share": 0.8103,
+    "old_ml_entry_or_intern_gig_share": 0.5308,
+    "entry_share_of_postings": 0.0984,
+    "stakeholders_senior_over_entry": 2.15,
+    "remote_senior_over_entry": 3.09,
+    "quant_finance_share": 0.9608,
+    "classification_family_precision_balanced_sample": 0.9083,
+    "classification_seniority_precision_balanced_sample": 0.975,
+    "classification_family_precision_weighted": 0.8876,
+    "classification_seniority_precision_weighted": 0.9543
+  },
+  "figures": [
+    "docs/figures/fig1_entry_skills_by_family.png",
+    "docs/figures/fig2_entry_vs_senior_skills.png",
+    "docs/figures/fig3_sql_excel_vs_dbt.png",
+    "docs/figures/fig4_top_companies_entry.png",
+    "docs/figures/fig5_posting_lifetime.png",
+    "docs/figures/fig6_remote_share.png"
+  ]
+}

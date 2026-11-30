@@ -1,0 +1,41 @@
+table dim_skill
+	lineageTag: b145ba8d-9bf3-5100-bfe6-283c1f7fa657
+
+	column skill_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ffd2d804-7aba-5b86-966b-1afb85b2390d
+		summarizeBy: none
+		sourceColumn: skill_key
+
+		annotation SummarizationSetBy = User
+
+	column skill
+		dataType: string
+		lineageTag: f96a95c2-85b1-5d8c-b758-0803e9b21508
+		summarizeBy: none
+		sourceColumn: skill
+
+		annotation SummarizationSetBy = User
+
+	column category
+		dataType: string
+		lineageTag: 2935a210-7688-562c-b1a3-a64dc9a7de44
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = User
+
+	partition dim_skill = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(ExportFolder & "dim_skill.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers", {{"skill_key", Int64.Type}, {"skill", type text}, {"category", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+  - name: raw
+    description: >
+      Parquet written by extract/snapshot.py from ds-scout's database (read-only). On DuckDB the files are read in place
+      (external_location); on BigQuery extract/load_bigquery.py loads them into the raw dataset first.
+    schema: raw
+    tables:
+      - name: postings
+        description: One file per snapshot day, every posting ds-scout has seen, without descriptions.
+        meta:
+          external_location: "read_parquet('{{ var('raw_dir') }}/postings/*/*.parquet', hive_partitioning = true)"
+      - name: descriptions
+        description: Description text for data-role postings, appended once per posting.
+        meta:
+          external_location: "read_parquet('{{ var('raw_dir') }}/descriptions/*.parquet')"
